@@ -1,0 +1,36 @@
+name: Sync Audited Pricing Data from StackQuoter
+
+on:
+  schedule:
+    # Syncs on the 2nd and 16th of each month at 09:00 UTC
+    - cron: "0 9 2,16 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest audited pricing JSON & Markdown
+        run: |
+          mkdir -p data
+          curl -fsSL https://stackquoter.com/api/v1/pricing | jq . > data/pricing-benchmarks.json
+          curl -fsSL https://stackquoter.com/pricing.md > PRICING.md
+          curl -fsSL https://stackquoter.com/llms-full.txt > BENCHMARKS.md
+
+      - name: Commit updated dataset if changed
+        run: |
+          git config user.name "stackquoter-bot"
+          git config user.email "hello@stackquoter.com"
+          if [[ -n $(git status --porcelain) ]]; then
+            git add data/pricing-benchmarks.json PRICING.md BENCHMARKS.md
+            git commit -m "chore(data): sync audited pricing benchmarks from stackquoter.com ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "Dataset already up to date."
+          fi
