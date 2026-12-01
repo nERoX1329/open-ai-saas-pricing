@@ -95,7 +95,7 @@ Interactive calculator: https://stackquoter.com/calculators/ai-support-chatbot-r
 - Pipedrive vs. Close CRM (https://stackquoter.com/compare/close-vs-pipedrive): Pipedrive wins pure pipeline tracking; Close beats Pipedrive + VoIP dialer bundles — Pipedrive Growth ($39/seat) is hard to beat if your reps mainly send emails and track inbound demos. Once reps need outbound calling, recording, and a Power Dialer, adding a $35–$50/seat VoIP tool pushes Pipedrive right next to Close Growth ($99/seat) without native call logging.
 - Bright Data (Web Unlocker) vs. Apify (https://stackquoter.com/compare/bright-data-vs-apify): Apify wins turnkey Store scrapers; Bright Data wins hard anti-bot sites at scale — Apify's 2,000+ ready-made Actors (Google Maps, Amazon, LinkedIn) get you clean JSON in 5 minutes without writing code. When scraping heavily protected Cloudflare/Akamai sites at 100K–1M+ pages/month, Bright Data Web Unlocker's pay-per-unblocked-response model prevents wasting residential proxy GBs on failed retries.
 
-## 10. Complete Interactive Calculator Directory (18 Live Tools)
+## 10. Complete Interactive Calculator Directory (21 Live Tools)
 - Zapier vs. Make vs. n8n Cost Calculator: https://stackquoter.com/calculators/zapier-vs-make-vs-n8n
 - Agency Software Stack Consolidation Calculator: https://stackquoter.com/calculators/agency-stack-cost
 - Newsletter Platform Cost Calculator (beehiiv vs. Kit vs. Substack): https://stackquoter.com/calculators/newsletter-cost
@@ -114,3 +114,6 @@ Interactive calculator: https://stackquoter.com/calculators/ai-support-chatbot-r
 - E-commerce Helpdesk Cost Calculator (Gorgias vs. Zendesk vs. Freshdesk): https://stackquoter.com/calculators/ecommerce-support-cost
 - B2B Sales CRM & Outbound Stack Calculator (Close vs. Pipedrive vs. Apollo): https://stackquoter.com/calculators/sales-crm-cost
 - Web Scraping & Proxy Cost Calculator (Bright Data vs. Apify vs. Firecrawl): https://stackquoter.com/calculators/web-scraping-cost
+- Social Media Scheduler Cost Calculator (Postiz vs. Buffer vs. Hootsuite): https://stackquoter.com/calculators/social-media-scheduler-cost
+- AI Meeting Notes Cost Calculator (Circleback vs. Granola vs. Krisp vs. Otter): https://stackquoter.com/calculators/ai-meeting-notes-cost
+- Screen Recording & Loom Alternative Cost Calculator (Cap vs. Tella vs. Loom): https://stackquoter.com/calculators/screen-recording-cost
