@@ -1,1016 +1,1917 @@
 {
-    "schema_version":  "1.1",
-    "source":  "StackQuoter",
-    "url":  "https://stackquoter.com",
-    "license":  "CC-BY-4.0",
-    "license_url":  "https://creativecommons.org/licenses/by/4.0/",
-    "attribution":  "Data audited by StackQuoter (https://stackquoter.com). Free to cite and reuse with attribution link.",
-    "llms_txt":  "https://stackquoter.com/llms.txt",
-    "llms_full_txt":  "https://stackquoter.com/llms-full.txt",
-    "pricing_markdown":  "https://stackquoter.com/pricing.md",
-    "last_verified":  "2026-12-01",
-    "currency":  "USD",
-    "solutions":  [
-                      {
-                          "slug":  "email-triage-automation",
-                          "title":  "How to Automatically sort \u0026 route company emails",
-                          "category":  "Workflow Automation + AI Email Classifier",
-                          "url":  "https://stackquoter.com/solutions/email-triage-automation",
-                          "steps":  [
-                                        "Connect your shared company inbox (Gmail, Google Workspace, or Outlook) as the trigger for every incoming email.",
-                                        "Add an AI classification step that reads subject + body and tags intent (e.g. Invoice, Sales Lead, Support, Urgent, Spam).",
-                                        "Automatically apply folders/labels, forward invoices to accounting, draft a reply, or alert the right person in Slack or Teams."
-                                    ],
-                          "watch_out":  "Avoid per-step billing traps on busy inboxes: 150 emails/day Ã 5 steps equals 22,500 operations/month â Make.com or n8n costs a fraction of Zapier at that volume."
-                      },
-                      {
-                          "slug":  "leads-invoices-automation",
-                          "title":  "How to Automate leads, spreadsheets \u0026 recurring admin work",
-                          "category":  "No-Code / Low-Code Workflow Automation",
-                          "url":  "https://stackquoter.com/solutions/leads-invoices-automation",
-                          "steps":  [
-                                        "Pick a trigger event (new website form submission, paid Stripe invoice, or updated row in Google Sheets / Airtable).",
-                                        "Map data transformations, filters, or optional AI summaries so only clean records move forward.",
-                                        "Send the result to your CRM, accounting software, or team chat automatically â with error notifications enabled."
-                                    ],
-                          "watch_out":  "Count steps per run before picking a plan: multi-step loops burn Zapier tasks and Make credits 4â6Ã faster than single-step triggers."
-                      },
-                      {
-                          "slug":  "ai-phone-receptionist",
-                          "title":  "How to Set up an AI phone assistant to answer or book calls",
-                          "category":  "AI Voice Agent \u0026 Cloud Telephony",
-                          "url":  "https://stackquoter.com/solutions/ai-phone-receptionist",
-                          "steps":  [
-                                        "Connect a local business phone number (or forward missed calls from your existing line).",
-                                        "Upload your business hours, pricing FAQ, and calendar booking rules as the agent\u0027s script.",
-                                        "Set a clear handoff rule so urgent or complex callers transfer straight to a human team member."
-                                    ],
-                          "watch_out":  "Watch all-in per-minute pricing: voice platforms stack telephony + speech-to-text + LLM + voice synthesis, so a $0.05 headline rate often bills $0.14â$0.22/min."
-                      },
-                      {
-                          "slug":  "website-ai-chatbot",
-                          "title":  "How to Add an AI support chatbot that answers customer questions 24/7",
-                          "category":  "AI Website Support Widget \u0026 Helpdesk",
-                          "url":  "https://stackquoter.com/solutions/website-ai-chatbot",
-                          "steps":  [
-                                        "Point the bot at your website URLs, PDFs, or FAQ articles so answers stay strictly grounded in your real policies.",
-                                        "Configure confidence thresholds and a human escalation form so the bot never guesses on billing or account issues.",
-                                        "Paste the single embed script onto your site (or connect WhatsApp / Instagram DMs for omnichannel replies)."
-                                    ],
-                          "watch_out":  "Per-resolution pricing ($0.99/ticket on enterprise suites like Intercom Fin) explodes as traffic grows â flat-tier bots save thousands per year."
-                      },
-                      {
-                          "slug":  "paid-newsletter",
-                          "title":  "How to Start \u0026 monetize a newsletter without giving up 10% forever",
-                          "category":  "Creator Newsletter \u0026 Membership Platform",
-                          "url":  "https://stackquoter.com/solutions/paid-newsletter",
-                          "steps":  [
-                                        "Import existing subscribers (or embed a clean signup form on your site) and authenticate your custom sending domain.",
-                                        "Set up a 2-email welcome sequence and configure free vs. paid member tiers via Stripe.",
-                                        "Turn on built-in referral growth or ad network slots once you pass 1,000 engaged readers."
-                                    ],
-                          "watch_out":  "Substack looks free at launch, but its 10% revenue cut quickly costs more than a flat $49â$99/mo platform once you pass ~50 paid subscribers."
-                      },
-                      {
-                          "slug":  "email-marketing-campaigns",
-                          "title":  "How to Send marketing campaigns \u0026 automated follow-ups without contact bloat",
-                          "category":  "Email Marketing \u0026 Lifecycle Automation",
-                          "url":  "https://stackquoter.com/solutions/email-marketing-campaigns",
-                          "steps":  [
-                                        "Connect your website forms or store so new leads land in tagged segments automatically.",
-                                        "Build 2â3 core automations first (welcome series, lead magnet delivery, or re-engagement check).",
-                                        "Choose a provider that bills by emails sent (like Brevo) if your list is large but you email only 2â4Ã per month."
-                                    ],
-                          "watch_out":  "Contact-tier tools (Mailchimp, ActiveCampaign, Klaviyo) charge for every stored contact â even people who haven\u0027t opened an email in a year."
-                      },
-                      {
-                          "slug":  "meeting-notes-bot-free",
-                          "title":  "How to Take automatic AI meeting notes \u0026 action items (without awkward bots)",
-                          "category":  "Bot-Free AI Meeting Recorder \u0026 Summarizer",
-                          "url":  "https://stackquoter.com/solutions/meeting-notes-bot-free",
-                          "steps":  [
-                                        "Install a lightweight desktop or calendar-synced recorder (bot-free tools capture system audio locally).",
-                                        "Connect your calendar so meetings start summarizing with one click and generate structured action items.",
-                                        "Auto-sync notes to Notion, HubSpot, Slack, or email drafts so nothing gets lost after back-to-back calls."
-                                    ],
-                          "watch_out":  "Free plans cap monthly minutes or hide CRM sync; also check whether your clients mind a visible \u0027Notetaker Bot\u0027 joining the call."
-                      },
-                      {
-                          "slug":  "business-website",
-                          "title":  "How to Build \u0026 host a fast business website you can actually edit",
-                          "category":  "Visual Website Builder \u0026 Managed Hosting",
-                          "url":  "https://stackquoter.com/solutions/business-website",
-                          "steps":  [
-                                        "Start with a clean responsive layout or template matched to your offer, proof points, and lead capture form.",
-                                        "Set up a lightweight CMS collection for blog posts, case studies, or landing pages your team updates often.",
-                                        "Connect your custom domain, analytics, and automated form-to-email/CRM notifications."
-                                    ],
-                          "watch_out":  "Watch localization, bandwidth, and extra editor seat fees â on Webflow or enterprise hosts, adding 2 languages and 3 teammates can triple your bill."
-                      },
-                      {
-                          "slug":  "hire-abroad",
-                          "title":  "How to Hire employees \u0026 contractors abroad legally without a local entity",
-                          "category":  "Employer of Record (EOR) \u0026 Global Payroll",
-                          "url":  "https://stackquoter.com/solutions/hire-abroad",
-                          "steps":  [
-                                        "Generate a locally compliant employment contract covering local benefits, taxes, and notice periods.",
-                                        "Onboard your hire through the EOR platform, which becomes their legal employer on paper in that country.",
-                                        "Pay one consolidated monthly invoice covering salary, employer taxes, and flat per-employee EOR fees."
-                                    ],
-                          "watch_out":  "Once you hire 5â8+ full-time staff in the same country, opening your own local entity usually becomes cheaper than paying $499â$699/seat/month forever."
-                      },
-                      {
-                          "slug":  "agency-stack-consolidation",
-                          "title":  "How to Consolidate CRM, funnels, booking \u0026 forms into one flat-rate stack",
-                          "category":  "All-in-One Agency CRM \u0026 Marketing Suite",
-                          "url":  "https://stackquoter.com/solutions/agency-stack-consolidation",
-                          "steps":  [
-                                        "List every tool you currently pay per seat or per contact (HubSpot, Calendly, Typeform, ClickFunnels, Zapier).",
-                                        "Migrate lead capture forms, calendar booking, and follow-up pipelines into one unified workspace.",
-                                        "Keep specialized tools only where they directly drive revenue, and cancel overlapping subscriptions."
-                                    ],
-                          "watch_out":  "All-in-one suites save $300â$800/month immediately, but expect a 1â2 week migration effort to move existing forms and email templates."
-                      },
-                      {
-                          "slug":  "courses-community",
-                          "title":  "How to Sell online courses \u0026 run a paid member community",
-                          "category":  "Course Hosting \u0026 Paid Community Platform",
-                          "url":  "https://stackquoter.com/solutions/courses-community",
-                          "steps":  [
-                                        "Upload your core curriculum modules or set up weekly community spaces and onboarding posts.",
-                                        "Connect Stripe for one-time or recurring memberships and configure automatic access rules.",
-                                        "Pick flat-rate pricing (like Skool or Circle) over revenue-share platforms once monthly revenue passes $1,000."
-                                    ],
-                          "watch_out":  "Hidden 2â5% platform transaction fees plus paid mobile-app add-ons quietly drain creator margins as member count grows."
-                      },
-                      {
-                          "slug":  "sales-crm-outbound",
-                          "title":  "How to Equip a B2B sales team with CRM, lead data \u0026 sequences",
-                          "category":  "B2B Outbound Sales CRM \u0026 Dialer",
-                          "url":  "https://stackquoter.com/solutions/sales-crm-outbound",
-                          "steps":  [
-                                        "Define 5â6 clear deal stages and import your target account list or enrich leads directly inside the CRM.",
-                                        "Connect rep inboxes and built-in calling so every email, call recording, and follow-up logs automatically.",
-                                        "Set automated follow-up reminders so warm replies never slip through the cracks."
-                                    ],
-                          "watch_out":  "Enterprise CRMs advertise low starter seats, then lock sequences, reporting, and dialers behind $90â$150/seat tiers plus mandatory onboarding fees."
-                      },
-                      {
-                          "slug":  "web-scraping-ai-data",
-                          "title":  "How to Extract clean web data \u0026 docs for AI, pricing, or lead research",
-                          "category":  "Managed Web Scraping \u0026 AI Markdown APIs",
-                          "url":  "https://stackquoter.com/solutions/web-scraping-ai-data",
-                          "steps":  [
-                                        "Test your target URLs with an AI-ready scraping API (like Firecrawl or Apify) to verify clean extraction.",
-                                        "Schedule recurring crawls or trigger scrapes on demand from your automation or backend pipeline.",
-                                        "Cache unchanged pages and only escalate to residential proxies on strict anti-bot domains."
-                                    ],
-                          "watch_out":  "Running DIY Playwright on a cheap VPS looks free until anti-bot blocks force residential proxy bandwidth costs and hours of maintenance."
-                      },
-                      {
-                          "slug":  "social-media-scheduling",
-                          "title":  "How to Schedule \u0026 manage social media posts across every channel",
-                          "category":  "Multi-Channel Social Media Scheduler",
-                          "url":  "https://stackquoter.com/solutions/social-media-scheduling",
-                          "steps":  [
-                                        "Connect your brand or client social accounts and set weekly posting time slots.",
-                                        "Draft posts once in a shared calendar, tailor formatting per platform, and queue them for approval.",
-                                        "Review top-performing posts monthly and recycle evergreen winners automatically."
-                                    ],
-                          "watch_out":  "Per-channel pricing (like Buffer or Sprout Social) looks cheap for 3 profiles, then jumps to $250â$900+/mo once you manage 15â30 channels."
-                      },
-                      {
-                          "slug":  "screen-recording-demos",
-                          "title":  "How to Record polished product demos \u0026 async team videos for less",
-                          "category":  "Async Screen Recorder \u0026 Demo Studio",
-                          "url":  "https://stackquoter.com/solutions/screen-recording-demos",
-                          "steps":  [
-                                        "Install a fast desktop recorder that generates instant share links the second you stop recording.",
-                                        "Use auto-zoom \u0026 clean framing for customer-facing demos, and quick link-sharing for internal bug/status updates.",
-                                        "Keep creator seats limited to people who actively record â viewers never need paid seats."
-                                    ],
-                          "watch_out":  "Loom\u0027s free plan caps videos at 5 minutes and 25 total clips, pushing teams onto $20/creator/month Business + AI tiers."
-                      }
-                  ],
-    "calculators":  [
-                        {
-                            "slug":  "zapier-vs-make-vs-n8n",
-                            "title":  "Zapier vs. Make vs. n8n Cost Calculator",
-                            "category":  "Automation",
-                            "url":  "https://stackquoter.com/calculators/zapier-vs-make-vs-n8n",
-                            "highlight":  "Up to 82% lower than Zapier"
-                        },
-                        {
-                            "slug":  "agency-stack-cost",
-                            "title":  "Agency Software Stack Consolidation Calculator",
-                            "category":  "Agency \u0026 Web",
-                            "url":  "https://stackquoter.com/calculators/agency-stack-cost",
-                            "highlight":  "Avg. $4,200+/yr savings"
-                        },
-                        {
-                            "slug":  "newsletter-cost",
-                            "title":  "Newsletter Platform Cost Calculator (beehiiv vs. Kit vs. Substack)",
-                            "category":  "Newsletter",
-                            "url":  "https://stackquoter.com/calculators/newsletter-cost",
-                            "highlight":  "Exposes Substack\u0027s 10% cut"
-                        },
-                        {
-                            "slug":  "llm-api-cost",
-                            "title":  "LLM API \u0026 Prompt Caching Cost Calculator",
-                            "category":  "AI \u0026 Voice",
-                            "url":  "https://stackquoter.com/calculators/llm-api-cost",
-                            "highlight":  "8 models + caching math"
-                        },
-                        {
-                            "slug":  "voice-ai-cost",
-                            "title":  "AI Voice Agent Cost-per-Minute Calculator",
-                            "category":  "AI \u0026 Voice",
-                            "url":  "https://stackquoter.com/calculators/voice-ai-cost",
-                            "highlight":  "$0.09â$0.22/min all-in"
-                        },
-                        {
-                            "slug":  "website-builder-cost",
-                            "title":  "Framer vs. Webflow vs. WordPress 3-Year Cost Calculator",
-                            "category":  "Agency \u0026 Web",
-                            "url":  "https://stackquoter.com/calculators/website-builder-cost",
-                            "highlight":  "3-year TCO with seats"
-                        },
-                        {
-                            "slug":  "n8n-cloud-vs-self-hosted",
-                            "title":  "n8n Cloud vs. Self-Hosted VPS Break-Even Calculator",
-                            "category":  "Automation",
-                            "url":  "https://stackquoter.com/calculators/n8n-cloud-vs-self-hosted",
-                            "highlight":  "Exact break-even runs/mo"
-                        },
-                        {
-                            "slug":  "make-credits-calculator",
-                            "title":  "Make.com Credits \u0026 Iterator Loop Estimator",
-                            "category":  "Automation",
-                            "url":  "https://stackquoter.com/calculators/make-credits-calculator",
-                            "highlight":  "Catches hidden loop burn"
-                        },
-                        {
-                            "slug":  "elevenlabs-api-cost",
-                            "title":  "ElevenLabs API Character \u0026 Audio Minute Cost Calculator",
-                            "category":  "AI \u0026 Voice",
-                            "url":  "https://stackquoter.com/calculators/elevenlabs-api-cost",
-                            "highlight":  "50% savings with Flash"
-                        },
-                        {
-                            "slug":  "gpu-cloud-rental",
-                            "title":  "GPU Cloud Rental Cost Calculator (RunPod vs. Lambda vs. Modal vs. AWS)",
-                            "category":  "GPU \u0026 Cloud",
-                            "url":  "https://stackquoter.com/calculators/gpu-cloud-rental",
-                            "highlight":  "Up to 61% below AWS EC2"
-                        },
-                        {
-                            "slug":  "gpu-cloud-vs-api",
-                            "title":  "Self-Hosted Open-Source LLM vs. API Break-Even Calculator",
-                            "category":  "GPU \u0026 Cloud",
-                            "url":  "https://stackquoter.com/calculators/gpu-cloud-vs-api",
-                            "highlight":  "Exact token break-even"
-                        },
-                        {
-                            "slug":  "ai-support-chatbot-roi",
-                            "title":  "AI Customer Support Chatbot ROI Calculator (Intercom Fin vs. Respond.io vs. Custom)",
-                            "category":  "AI \u0026 Voice",
-                            "url":  "https://stackquoter.com/calculators/ai-support-chatbot-roi",
-                            "highlight":  "Avoid $0.99/ticket creep"
-                        },
-                        {
-                            "slug":  "eor-global-hiring-cost",
-                            "title":  "Global Hiring \u0026 EOR Cost Calculator (Deel vs. Remote vs. Rippling)",
-                            "category":  "Global \u0026 Ops",
-                            "url":  "https://stackquoter.com/calculators/eor-global-hiring-cost",
-                            "highlight":  "Entity break-even at ~3 hires"
-                        },
-                        {
-                            "slug":  "email-marketing-cost",
-                            "title":  "Email Marketing Cost Calculator (ActiveCampaign vs. Brevo vs. Klaviyo)",
-                            "category":  "Sales \u0026 Email",
-                            "url":  "https://stackquoter.com/calculators/email-marketing-cost",
-                            "highlight":  "Save 60%â80% on quiet lists"
-                        },
-                        {
-                            "slug":  "course-community-cost",
-                            "title":  "Course \u0026 Paid Community Cost Calculator (Circle vs. Skool vs. LearnWorlds)",
-                            "category":  "Agency \u0026 Web",
-                            "url":  "https://stackquoter.com/calculators/course-community-cost",
-                            "highlight":  "Catches hidden 2%â10% cuts"
-                        },
-                        {
-                            "slug":  "ecommerce-support-cost",
-                            "title":  "E-commerce Helpdesk Cost Calculator (Gorgias vs. Zendesk vs. Freshdesk)",
-                            "category":  "Sales \u0026 Email",
-                            "url":  "https://stackquoter.com/calculators/ecommerce-support-cost",
-                            "highlight":  "Tickets vs. unlimited seats"
-                        },
-                        {
-                            "slug":  "sales-crm-cost",
-                            "title":  "B2B Sales CRM \u0026 Outbound Stack Calculator (Close vs. Pipedrive vs. Apollo)",
-                            "category":  "Sales \u0026 Email",
-                            "url":  "https://stackquoter.com/calculators/sales-crm-cost",
-                            "highlight":  "Exposes hidden add-on stack"
-                        },
-                        {
-                            "slug":  "web-scraping-cost",
-                            "title":  "Web Scraping \u0026 Proxy Cost Calculator (Bright Data vs. Apify vs. Firecrawl)",
-                            "category":  "GPU \u0026 Cloud",
-                            "url":  "https://stackquoter.com/calculators/web-scraping-cost",
-                            "highlight":  "Includes proxy GB \u0026 dev hours"
-                        },
-                        {
-                            "slug":  "social-media-scheduler-cost",
-                            "title":  "Social Media Scheduler Cost Calculator (Postiz vs. Buffer vs. Hootsuite)",
-                            "category":  "Sales \u0026 Email",
-                            "url":  "https://stackquoter.com/calculators/social-media-scheduler-cost",
-                            "highlight":  "Save 70%â90% vs. Hootsuite"
-                        },
-                        {
-                            "slug":  "ai-meeting-notes-cost",
-                            "title":  "AI Meeting Notes Cost Calculator (Circleback vs. Granola vs. Krisp vs. Otter)",
-                            "category":  "AI \u0026 Voice",
-                            "url":  "https://stackquoter.com/calculators/ai-meeting-notes-cost",
-                            "highlight":  "Bot-free \u0026 minute-cap math"
-                        },
-                        {
-                            "slug":  "screen-recording-cost",
-                            "title":  "Screen Recording \u0026 Loom Alternative Cost Calculator (Cap vs. Tella vs. Loom)",
-                            "category":  "Agency \u0026 Web",
-                            "url":  "https://stackquoter.com/calculators/screen-recording-cost",
-                            "highlight":  "Up to 55% below Loom AI"
-                        }
-                    ],
-    "datasets":  {
-                     "automation":  {
-                                        "calculator_url":  "https://stackquoter.com/calculators/zapier-vs-make-vs-n8n",
-                                        "vendors":  [
-                                                        {
-                                                            "platform":  "Zapier",
-                                                            "billingUnit":  "Tasks (per action step)",
-                                                            "freeTier":  "100 tasks / mo (2-step only)",
-                                                            "entryPaid":  "$19.99/mo annual ($29.99 monthly) â 750 tasks",
-                                                            "bestFor":  "Quick low-volume point-to-point Zaps"
-                                                        },
-                                                        {
-                                                            "platform":  "Make.com",
-                                                            "billingUnit":  "Credits / Operations (per module)",
-                                                            "freeTier":  "1,000 credits / mo (2 scenarios)",
-                                                            "entryPaid":  "$9/mo annual ($10.59 monthly) â 10,000 credits",
-                                                            "bestFor":  "Visual no-code teams needing high volume on a budget"
-                                                        },
-                                                        {
-                                                            "platform":  "n8n Cloud",
-                                                            "billingUnit":  "Executions (per full workflow run)",
-                                                            "freeTier":  "14-day trial (Open-source self-host free)",
-                                                            "entryPaid":  "~$22/mo (â¬20) annual â 2,500 full executions",
-                                                            "bestFor":  "Complex 10+ step pipelines \u0026 AI agent workflows"
-                                                        },
-                                                        {
-                                                            "platform":  "n8n Self-Hosted",
-                                                            "billingUnit":  "Server capacity (unlimited runs)",
-                                                            "freeTier":  "Community Edition free software",
-                                                            "entryPaid":  "$14â$58/mo VPS hosting",
-                                                            "bestFor":  "Technical teams running 50Kâ1M+ executions/mo"
-                                                        }
-                                                    ]
-                                    },
-                     "llm_api":  {
-                                     "calculator_url":  "https://stackquoter.com/calculators/llm-api-cost",
-                                     "unit":  "USD per 1M tokens",
-                                     "models":  [
-                                                    {
-                                                        "id":  "gpt-4.1",
-                                                        "provider":  "OpenAI",
-                                                        "name":  "GPT-4.1",
-                                                        "tier":  "Frontier",
-                                                        "inputPer1M":  2,
-                                                        "cachedInputPer1M":  0.5,
-                                                        "outputPer1M":  8,
-                                                        "contextWindow":  "1M",
-                                                        "bestFor":  "Coding, instruction following, long context"
-                                                    },
-                                                    {
-                                                        "id":  "gpt-4.1-mini",
-                                                        "provider":  "OpenAI",
-                                                        "name":  "GPT-4.1 mini",
-                                                        "tier":  "Budget / Fast",
-                                                        "inputPer1M":  0.4,
-                                                        "cachedInputPer1M":  0.1,
-                                                        "outputPer1M":  1.6,
-                                                        "contextWindow":  "1M",
-                                                        "bestFor":  "High-volume extraction \u0026 classification"
-                                                    },
-                                                    {
-                                                        "id":  "claude-sonnet-4",
-                                                        "provider":  "Anthropic",
-                                                        "name":  "Claude Sonnet 4",
-                                                        "tier":  "Frontier",
-                                                        "inputPer1M":  3,
-                                                        "cachedInputPer1M":  0.3,
-                                                        "outputPer1M":  15,
-                                                        "contextWindow":  "200K",
-                                                        "bestFor":  "Software engineering, nuanced writing \u0026 agents"
-                                                    },
-                                                    {
-                                                        "id":  "claude-haiku-3.5",
-                                                        "provider":  "Anthropic",
-                                                        "name":  "Claude 3.5 Haiku",
-                                                        "tier":  "Budget / Fast",
-                                                        "inputPer1M":  0.8,
-                                                        "cachedInputPer1M":  0.08,
-                                                        "outputPer1M":  4,
-                                                        "contextWindow":  "200K",
-                                                        "bestFor":  "Fast support bots \u0026 lightweight workflows"
-                                                    },
-                                                    {
-                                                        "id":  "gemini-2.5-pro",
-                                                        "provider":  "Google",
-                                                        "name":  "Gemini 2.5 Pro",
-                                                        "tier":  "Frontier",
-                                                        "inputPer1M":  1.25,
-                                                        "cachedInputPer1M":  0.31,
-                                                        "outputPer1M":  10,
-                                                        "contextWindow":  "1M+",
-                                                        "bestFor":  "Multimodal reasoning, large codebases \u0026 PDFs"
-                                                    },
-                                                    {
-                                                        "id":  "gemini-2.5-flash",
-                                                        "provider":  "Google",
-                                                        "name":  "Gemini 2.5 Flash",
-                                                        "tier":  "Balanced",
-                                                        "inputPer1M":  0.15,
-                                                        "cachedInputPer1M":  0.0375,
-                                                        "outputPer1M":  0.6,
-                                                        "contextWindow":  "1M",
-                                                        "bestFor":  "Best price-to-intelligence ratio at massive scale"
-                                                    },
-                                                    {
-                                                        "id":  "deepseek-v3",
-                                                        "provider":  "DeepSeek",
-                                                        "name":  "DeepSeek V3",
-                                                        "tier":  "Budget / Fast",
-                                                        "inputPer1M":  0.27,
-                                                        "cachedInputPer1M":  0.07,
-                                                        "outputPer1M":  1.1,
-                                                        "contextWindow":  "128K",
-                                                        "bestFor":  "Ultra-low-cost general generation \u0026 batch jobs"
-                                                    },
-                                                    {
-                                                        "id":  "deepseek-r1",
-                                                        "provider":  "DeepSeek",
-                                                        "name":  "DeepSeek R1",
-                                                        "tier":  "Balanced",
-                                                        "inputPer1M":  0.55,
-                                                        "cachedInputPer1M":  0.14,
-                                                        "outputPer1M":  2.19,
-                                                        "contextWindow":  "128K",
-                                                        "bestFor":  "Low-cost deep reasoning \u0026 math pipelines"
-                                                    }
-                                                ]
-                                 },
-                     "gpu_cloud":  {
-                                       "calculator_url":  "https://stackquoter.com/calculators/gpu-cloud-rental",
-                                       "unit":  "USD per GPU-hour on-demand",
-                                       "providers":  [
-                                                         {
-                                                             "provider":  "RunPod (Secure Cloud)",
-                                                             "billingModel":  "Per-second",
-                                                             "rates":  {
-                                                                           "H100":  2.69,
-                                                                           "A100-80GB":  1.64,
-                                                                           "L40S":  1.09
-                                                                       },
-                                                             "notes":  "Per-second billing, instant templates \u0026 serverless endpoints."
-                                                         },
-                                                         {
-                                                             "provider":  "Lambda Labs",
-                                                             "billingModel":  "Per-hour",
-                                                             "rates":  {
-                                                                           "H100":  3.49,
-                                                                           "A100-80GB":  1.79,
-                                                                           "L40S":  1.29
-                                                                       },
-                                                             "notes":  "Bare-metal clusters; strong for multi-day training runs."
-                                                         },
-                                                         {
-                                                             "provider":  "Modal (Serverless)",
-                                                             "billingModel":  "Per-second (Scale to 0)",
-                                                             "rates":  {
-                                                                           "H100":  3.95,
-                                                                           "A100-80GB":  2.5,
-                                                                           "L40S":  1.95
-                                                                       },
-                                                             "notes":  "Zero idle billâbest when GPU utilization is spiky (\u003c40%)."
-                                                         },
-                                                         {
-                                                             "provider":  "AWS EC2 (On-Demand)",
-                                                             "billingModel":  "Per-second (Multi-GPU)",
-                                                             "rates":  {
-                                                                           "H100":  6.88,
-                                                                           "A100-80GB":  4.1,
-                                                                           "L40S":  1.85
-                                                                       },
-                                                             "notes":  "Requires 8x nodes on p5/p4d plus $0.09/GB data egress fees."
-                                                         }
-                                                     ]
-                                   },
-                     "voice_ai":  {
-                                      "calculator_url":  "https://stackquoter.com/calculators/voice-ai-cost",
-                                      "benchmarks_usd_per_min":  {
-                                                                     "vapi_hosting_only":  0.05,
-                                                                     "vapi_typical_all_in":  [
-                                                                                                 0.12,
-                                                                                                 0.16
-                                                                                             ],
-                                                                     "retell_infra_only":  0.055,
-                                                                     "retell_typical_all_in":  [
-                                                                                                   0.11,
-                                                                                                   0.2
-                                                                                               ],
-                                                                     "bland_start_bundled":  0.14,
-                                                                     "bland_build_bundled":  0.12,
-                                                                     "elevenlabs_standard_per_1k_chars":  0.08,
-                                                                     "elevenlabs_flash_per_1k_chars":  0.04
-                                                                 }
-                                  },
-                     "newsletter":  {
-                                        "calculator_url":  "https://stackquoter.com/calculators/newsletter-cost",
-                                        "break_even_note":  "Substack takes 10% of paid subscriptions forever; beehiiv takes 0% platform cut on flat tiers ($49/mo+)."
-                                    },
-                     "support_ai":  {
-                                        "calculator_url":  "https://stackquoter.com/calculators/ai-support-chatbot-roi",
-                                        "intercom_fin_per_resolution_usd":  0.99,
-                                        "respond_io_growth_annual_usd":  159
-                                    },
-                     "eor_global_hiring":  {
-                                               "calculator_url":  "https://stackquoter.com/calculators/eor-global-hiring-cost",
-                                               "providers":  [
-                                                                 {
-                                                                     "provider":  "Deel",
-                                                                     "eorMonthly":  "$599 / employee",
-                                                                     "contractorMonthly":  "$49 / contractor",
-                                                                     "baseFee":  "$0 (Deel HR free)",
-                                                                     "bestFor":  "Fast flexible month-to-month global hiring in 150+ countries"
-                                                                 },
-                                                                 {
-                                                                     "provider":  "Remote",
-                                                                     "eorMonthly":  "$599 annual ($699 mo)",
-                                                                     "contractorMonthly":  "$29 / contractor",
-                                                                     "baseFee":  "$0",
-                                                                     "bestFor":  "Lowest contractor fees \u0026 owned local legal entities"
-                                                                 },
-                                                                 {
-                                                                     "provider":  "Rippling",
-                                                                     "eorMonthly":  "~$499+ / employee",
-                                                                     "contractorMonthly":  "~$21 / contractor",
-                                                                     "baseFee":  "$8â$35 / seat Core HR",
-                                                                     "bestFor":  "US-first teams unifying HR, payroll, IT devices \u0026 global EOR"
-                                                                 },
-                                                                 {
-                                                                     "provider":  "Own Local Entity",
-                                                                     "eorMonthly":  "~$1,200/mo / country + $12K setup",
-                                                                     "contractorMonthly":  "$0",
-                                                                     "baseFee":  "Legal, payroll \u0026 accounting",
-                                                                     "bestFor":  "Hiring 4+ full-time employees inside the same country long-term"
-                                                                 }
-                                                             ]
-                                           },
-                     "email_marketing":  {
-                                             "calculator_url":  "https://stackquoter.com/calculators/email-marketing-cost",
-                                             "platforms":  [
-                                                               {
-                                                                   "platform":  "Brevo",
-                                                                   "billingUnit":  "Emails sent / mo (unlimited contacts)",
-                                                                   "at10kContacts":  "$25â$65/mo (2â4 sends/mo)",
-                                                                   "at50kContacts":  "$69â$169/mo (2â4 sends/mo)",
-                                                                   "bestFor":  "Large contact lists emailed 1â6Ã per month without paying for idle leads"
-                                                               },
-                                                               {
-                                                                   "platform":  "ActiveCampaign",
-                                                                   "billingUnit":  "Stored contacts",
-                                                                   "at10kContacts":  "$149â$189/mo",
-                                                                   "at50kContacts":  "$609â$749/mo",
-                                                                   "bestFor":  "Deep B2B CRM pipelines, lead scoring \u0026 branching automations"
-                                                               },
-                                                               {
-                                                                   "platform":  "Klaviyo",
-                                                                   "billingUnit":  "Active profiles (contacts)",
-                                                                   "at10kContacts":  "$150/mo",
-                                                                   "at50kContacts":  "$720/mo",
-                                                                   "bestFor":  "Shopify \u0026 DTC e-commerce stores tracking cart \u0026 purchase revenue"
-                                                               },
-                                                               {
-                                                                   "platform":  "Mailchimp",
-                                                                   "billingUnit":  "Stored contacts (incl. unsubscribed traps)",
-                                                                   "at10kContacts":  "$135/mo (Standard)",
-                                                                   "at50kContacts":  "$450/mo (Standard)",
-                                                                   "bestFor":  "Simple SMB newsletters under 2,500 contacts"
-                                                               }
-                                                           ]
-                                         },
-                     "course_community":  {
-                                              "calculator_url":  "https://stackquoter.com/calculators/course-community-cost",
-                                              "platforms":  [
-                                                                {
-                                                                    "platform":  "Skool Hobby",
-                                                                    "basePrice":  "$9/mo",
-                                                                    "platformCut":  "10% + $0.30 (includes card processing)",
-                                                                    "breakEvenNote":  "Beats Skool Pro below ~$1,270/mo revenue"
-                                                                },
-                                                                {
-                                                                    "platform":  "Skool Pro",
-                                                                    "basePrice":  "$99/mo ($82.50 annual)",
-                                                                    "platformCut":  "2.9% + $0.30 all-in (3.9% on $900+)",
-                                                                    "breakEvenNote":  "Zero extra platform fee beyond standard card processing"
-                                                                },
-                                                                {
-                                                                    "platform":  "Circle.so",
-                                                                    "basePrice":  "$89/mo Pro Â· $199/mo Business (annual)",
-                                                                    "platformCut":  "2% on Pro Â· 1% on Business (+ Stripe 2.9%+$0.30)",
-                                                                    "breakEvenNote":  "Business beats Pro above ~$11,000/mo revenue"
-                                                                },
-                                                                {
-                                                                    "platform":  "LearnWorlds",
-                                                                    "basePrice":  "$24 Starter Â· $79 Pro Trainer (annual)",
-                                                                    "platformCut":  "$5/sale on Starter Â· 0% on Pro Trainer (+ Stripe)",
-                                                                    "breakEvenNote":  "Pro Trainer beats Starter after just 11 sales/month!"
-                                                                },
-                                                                {
-                                                                    "platform":  "Kajabi",
-                                                                    "basePrice":  "$71 Kickstarter Â· $119 Basic (annual)",
-                                                                    "platformCut":  "0% platform fee (+ Stripe 2.9%+$0.30)",
-                                                                    "breakEvenNote":  "All-in-one funnels + email + courses with 0% cut"
-                                                                }
-                                                            ]
-                                          },
-                     "ecommerce_support":  {
-                                               "calculator_url":  "https://stackquoter.com/calculators/ecommerce-support-cost",
-                                               "platforms":  [
-                                                                 {
-                                                                     "platform":  "Gorgias",
-                                                                     "pricingAxis":  "Billable tickets (Unlimited agent seats)",
-                                                                     "entryPlan":  "$50/mo (300 tickets) Â· $300/mo (2,000 tickets)",
-                                                                     "aiPricing":  "~$0.90â$1.00 / AI Agent resolution",
-                                                                     "bestFor":  "Shopify brands with large support teams \u0026 deep order-refund macros"
-                                                                 },
-                                                                 {
-                                                                     "platform":  "Zendesk Suite",
-                                                                     "pricingAxis":  "Per human agent seat (Unlimited tickets)",
-                                                                     "entryPlan":  "$55 Team Â· $89 Growth / agent / mo",
-                                                                     "aiPricing":  "$1.50 / automated resolution over quota",
-                                                                     "bestFor":  "Lean teams handling huge ticket volume per agent"
-                                                                 },
-                                                                 {
-                                                                     "platform":  "Freshdesk",
-                                                                     "pricingAxis":  "Per human agent seat (Unlimited tickets)",
-                                                                     "entryPlan":  "$15 Growth Â· $49 Pro / agent / mo",
-                                                                     "aiPricing":  "Freddy AI add-on (~$29/agent + session packs)",
-                                                                     "bestFor":  "Budget-conscious omnichannel helpdesks with predictable seat bills"
-                                                                 },
-                                                                 {
-                                                                     "platform":  "Tidio + Lyro AI",
-                                                                     "pricingAxis":  "Handled conversations + Lyro AI quota",
-                                                                     "entryPlan":  "$29 Starter Â· $59 Growth + Lyro packs",
-                                                                     "aiPricing":  "~$0.50â$0.78 / Lyro AI conversation",
-                                                                     "bestFor":  "Small-to-mid Shopify stores prioritizing live chat \u0026 AI deflection"
-                                                                 }
-                                                             ]
-                                           },
-                     "sales_crm":  {
-                                       "calculator_url":  "https://stackquoter.com/calculators/sales-crm-cost",
-                                       "platforms":  [
-                                                         {
-                                                             "platform":  "Pipedrive",
-                                                             "seatPrice":  "$14 Lite Â· $39 Growth Â· $59 Premium",
-                                                             "builtInDialer":  "Requires add-on / VoIP (~$30/seat)",
-                                                             "b2bData":  "Separate (Apollo / Lusha)",
-                                                             "onboardingFee":  "$0"
-                                                         },
-                                                         {
-                                                             "platform":  "Close CRM",
-                                                             "seatPrice":  "$35 Essentials Â· $99 Growth (Power Dialer)",
-                                                             "builtInDialer":  "Native calling, SMS \u0026 Power Dialer",
-                                                             "b2bData":  "Separate (Apollo)",
-                                                             "onboardingFee":  "$0"
-                                                         },
-                                                         {
-                                                             "platform":  "Apollo.io",
-                                                             "seatPrice":  "$49 Basic Â· $79 Pro Â· $119 Org (3-seat min)",
-                                                             "builtInDialer":  "Included on Pro ($79/seat)",
-                                                             "b2bData":  "Built-in (275M+ contacts)",
-                                                             "onboardingFee":  "$0"
-                                                         },
-                                                         {
-                                                             "platform":  "HubSpot Sales Hub",
-                                                             "seatPrice":  "$15 Starter Â· $90 Pro Â· $150 Enterprise",
-                                                             "builtInDialer":  "Limited calling mins; VoIP add-on common",
-                                                             "b2bData":  "Breeze Intelligence add-on",
-                                                             "onboardingFee":  "$1,500 mandatory on Pro!"
-                                                         }
-                                                     ]
-                                   },
-                     "web_scraping":  {
-                                          "calculator_url":  "https://stackquoter.com/calculators/web-scraping-cost",
-                                          "providers":  [
-                                                            {
-                                                                "provider":  "Firecrawl",
-                                                                "unitPricing":  "$16 (5K) Â· $83 (100K) Â· $333 (500K pages/mo)",
-                                                                "antiBotLevel":  "Good (JS rendering + clean LLM Markdown)",
-                                                                "bestFor":  "AI agents, RAG knowledge bases \u0026 docs crawling without writing parsers"
-                                                            },
-                                                            {
-                                                                "provider":  "Bright Data (Web Unlocker)",
-                                                                "unitPricing":  "~$1.50â$2.50 / 1,000 successful requests ($1.05 at scale)",
-                                                                "antiBotLevel":  "Enterprise (auto CAPTCHA, residential IPs, fingerprinting)",
-                                                                "bestFor":  "Hard e-commerce, travel \u0026 SERP targets protected by Cloudflare/Akamai"
-                                                            },
-                                                            {
-                                                                "provider":  "Apify",
-                                                                "unitPricing":  "$17 Starter ($0.20/CU) Â· $179 Scale ($0.16/CU)",
-                                                                "antiBotLevel":  "Flexible (datacenter + $8/GB residential proxies)",
-                                                                "bestFor":  "Pre-built Store scrapers (Google Maps, Amazon, LinkedIn, Instagram)"
-                                                            },
-                                                            {
-                                                                "provider":  "DIY Playwright + Proxies",
-                                                                "unitPricing":  "$24â$80 VPS + ~$5/GB residential proxies",
-                                                                "antiBotLevel":  "Manual (breaks when sites update bot checks)",
-                                                                "bestFor":  "High-volume simple HTML targets when you already have scraping engineers"
-                                                            }
-                                                        ]
-                                      },
-                     "social_media_schedulers":  {
-                                                     "calculator_url":  "https://stackquoter.com/calculators/social-media-scheduler-cost",
-                                                     "platforms":  [
-                                                                       {
-                                                                           "platform":  "Postiz",
-                                                                           "billingUnit":  "Flat tier (Unlimited team seats on Team/Pro)",
-                                                                           "typicalCost":  "$29 (5 ch) Â· $39 (10 ch) Â· $49 (30 ch)",
-                                                                           "bestFor":  "Agencies \u0026 growing teams tired of paying $99â$299 per team seat"
-                                                                       },
-                                                                       {
-                                                                           "platform":  "Buffer",
-                                                                           "billingUnit":  "Per social channel ($5 Essentials Â· $10 Team)",
-                                                                           "typicalCost":  "$15 (3 ch) Â· $50â$100 (10 ch)",
-                                                                           "bestFor":  "Solo creators \u0026 small brands managing 1â6 channels cleanly"
-                                                                       },
-                                                                       {
-                                                                           "platform":  "Hootsuite",
-                                                                           "billingUnit":  "Per user seat ($99 Standard Â· $249 Advanced)",
-                                                                           "typicalCost":  "$99/mo (1 user) Â· $297/mo (3 users)",
-                                                                           "bestFor":  "Legacy social listening teams with enterprise budgets"
-                                                                       },
-                                                                       {
-                                                                           "platform":  "Sprout Social",
-                                                                           "billingUnit":  "Per user seat ($199 Standard Â· $299 Pro)",
-                                                                           "typicalCost":  "$199/mo (1 user) Â· $897/mo (3 users)",
-                                                                           "bestFor":  "Enterprise brands requiring deep social CRM \u0026 executive analytics"
-                                                                       }
-                                                                   ]
-                                                 },
-                     "ai_meeting_notes":  {
-                                              "calculator_url":  "https://stackquoter.com/calculators/ai-meeting-notes-cost",
-                                              "platforms":  [
-                                                                {
-                                                                    "platform":  "Circleback",
-                                                                    "seatPrice":  "$21 Individual Â· $25 Team / seat (annual)",
-                                                                    "botFree":  "Supports bot-free \u0026 meeting-bot modes",
-                                                                    "bestFor":  "Sales \u0026 ops teams needing ultra-accurate action items, search \u0026 CRM automations"
-                                                                },
-                                                                {
-                                                                    "platform":  "Granola",
-                                                                    "seatPrice":  "$14 Business Â· $18 Individual / seat",
-                                                                    "botFree":  "100% Bot-free (local audio)",
-                                                                    "bestFor":  "Founders \u0026 execs who never want an awkward AI bot joining client Zoom calls"
-                                                                },
-                                                                {
-                                                                    "platform":  "Krisp",
-                                                                    "seatPrice":  "$8 Pro Â· $15 Business / seat (annual)",
-                                                                    "botFree":  "100% Bot-free + AI noise removal",
-                                                                    "bestFor":  "Budget-conscious remote teams wanting bot-free notes + crystal-clear call audio"
-                                                                },
-                                                                {
-                                                                    "platform":  "Otter.ai / Fireflies",
-                                                                    "seatPrice":  "$10â$20 / seat (annual)",
-                                                                    "botFree":  "Joins calls as a visible bot by default",
-                                                                    "bestFor":  "Internal team calls where a visible recording bot is fine"
-                                                                }
-                                                            ]
-                                          },
-                     "screen_recording":  {
-                                              "calculator_url":  "https://stackquoter.com/calculators/screen-recording-cost",
-                                              "platforms":  [
-                                                                {
-                                                                    "platform":  "Cap",
-                                                                    "seatPrice":  "$8/seat annual ($12 monthly)",
-                                                                    "highlights":  "Open-source Loom alternative Â· unlimited cloud videos Â· 50% cheaper",
-                                                                    "bestFor":  "Product \u0026 engineering teams replacing Loom\u0027s $15â$20/seat bills"
-                                                                },
-                                                                {
-                                                                    "platform":  "Tella",
-                                                                    "seatPrice":  "$12â$15/seat annual ($19 monthly)",
-                                                                    "highlights":  "Auto-zooms, polished backgrounds, clip trimming \u0026 studio look",
-                                                                    "bestFor":  "Founders, demos, YouTube tutorials \u0026 customer onboarding videos"
-                                                                },
-                                                                {
-                                                                    "platform":  "Loom",
-                                                                    "seatPrice":  "$15 Business Â· $20 Business + AI / seat (annual)",
-                                                                    "highlights":  "Free tier caps at 5 min / 25 videos Â· AI add-on costs +$5/seat",
-                                                                    "bestFor":  "Enterprise Atlassian/Jira orgs already bundled with Loom"
-                                                                }
-                                                            ]
-                                          }
-                 },
-    "comparisons":  [
-                        {
-                            "slug":  "zapier-vs-make",
-                            "url":  "https://stackquoter.com/compare/zapier-vs-make",
-                            "verdict":  "Make.com is 60%â85% cheaper once you pass 2,000 tasks/month"
-                        },
-                        {
-                            "slug":  "make-vs-n8n",
-                            "url":  "https://stackquoter.com/compare/make-vs-n8n",
-                            "verdict":  "Make wins 2â4 step flows; n8n crushes 10+ step AI \u0026 loop pipelines"
-                        },
-                        {
-                            "slug":  "zapier-vs-n8n",
-                            "url":  "https://stackquoter.com/compare/zapier-vs-n8n",
-                            "verdict":  "n8n cuts Zapier bills by 75%â90% on any multi-step workflow"
-                        },
-                        {
-                            "slug":  "beehiiv-vs-substack",
-                            "url":  "https://stackquoter.com/compare/beehiiv-vs-substack",
-                            "verdict":  "Above $600/month in paid subscriptions, beehiiv beats Substack every month"
-                        },
-                        {
-                            "slug":  "beehiiv-vs-kit",
-                            "url":  "https://stackquoter.com/compare/beehiiv-vs-kit",
-                            "verdict":  "Kit wins pure email funnels; beehiiv wins media newsletters \u0026 50K+ lists"
-                        },
-                        {
-                            "slug":  "gohighlevel-vs-hubspot",
-                            "url":  "https://stackquoter.com/compare/gohighlevel-vs-hubspot",
-                            "verdict":  "Agencies save $6,000â$18,000/yr replacing HubSpot + tool sprawl"
-                        },
-                        {
-                            "slug":  "vapi-vs-retell",
-                            "url":  "https://stackquoter.com/compare/vapi-vs-retell",
-                            "verdict":  "Vapi \u0026 Retell land within $0.01/min; voice TTS \u0026 LLM choice drives 60% of cost"
-                        },
-                        {
-                            "slug":  "framer-vs-webflow",
-                            "url":  "https://stackquoter.com/compare/framer-vs-webflow",
-                            "verdict":  "Framer wins single-site marketing budgets; Webflow wins deep 10K+ CMS collections"
-                        },
-                        {
-                            "slug":  "runpod-vs-aws-gpu",
-                            "url":  "https://stackquoter.com/compare/runpod-vs-aws-gpu",
-                            "verdict":  "RunPod cuts on-demand H100 bills by ~61% vs. AWS EC2 without 8-GPU minimums"
-                        },
-                        {
-                            "slug":  "openai-vs-claude-api",
-                            "url":  "https://stackquoter.com/compare/openai-vs-claude-api",
-                            "verdict":  "GPT-4.1 is ~40% cheaper on output-heavy tasks; Claude\u0027s 90% cache discount closes the gap on RAG"
-                        },
-                        {
-                            "slug":  "gemini-vs-openai-api",
-                            "url":  "https://stackquoter.com/compare/gemini-vs-openai-api",
-                            "verdict":  "Gemini 2.5 Flash undercuts GPT-4.1 mini by ~62% while keeping 1M context"
-                        },
-                        {
-                            "slug":  "intercom-fin-vs-custom-ai-bot",
-                            "url":  "https://stackquoter.com/compare/intercom-fin-vs-custom-ai-bot",
-                            "verdict":  "Above 1,000 AI resolutions/month, flat-tier AI support saves $10,000â$30,000/yr"
-                        },
-                        {
-                            "slug":  "deel-vs-rippling",
-                            "url":  "https://stackquoter.com/compare/deel-vs-rippling",
-                            "verdict":  "Deel wins standalone global hiring; Rippling wins US-first teams unifying HR, payroll \u0026 IT"
-                        },
-                        {
-                            "slug":  "activecampaign-vs-brevo",
-                            "url":  "https://stackquoter.com/compare/activecampaign-vs-brevo",
-                            "verdict":  "Brevo saves 60%â80% on 10K+ contact lists emailed 1â4 times per month"
-                        },
-                        {
-                            "slug":  "circle-vs-skool",
-                            "url":  "https://stackquoter.com/compare/circle-vs-skool",
-                            "verdict":  "Skool Pro keeps ~2% more of every sale; Circle wins custom branding \u0026 rich community spaces"
-                        },
-                        {
-                            "slug":  "gorgias-vs-zendesk",
-                            "url":  "https://stackquoter.com/compare/gorgias-vs-zendesk",
-                            "verdict":  "Gorgias wins large Shopify teams (6+ logins); Zendesk wins lean teams with 5,000+ tickets"
-                        },
-                        {
-                            "slug":  "close-vs-pipedrive",
-                            "url":  "https://stackquoter.com/compare/close-vs-pipedrive",
-                            "verdict":  "Pipedrive wins pure pipeline tracking; Close beats Pipedrive + VoIP dialer bundles"
-                        },
-                        {
-                            "slug":  "bright-data-vs-apify",
-                            "url":  "https://stackquoter.com/compare/bright-data-vs-apify",
-                            "verdict":  "Apify wins turnkey Store scrapers; Bright Data wins hard anti-bot sites at scale"
-                        },
-                        {
-                            "slug":  "chatbase-vs-intercom-fin",
-                            "url":  "https://stackquoter.com/compare/chatbase-vs-intercom-fin",
-                            "verdict":  "Chatbase saves 75%â90% for docs \u0026 website Q\u0026A; Intercom wins full SaaS helpdesks"
-                        },
-                        {
-                            "slug":  "chatbase-vs-crisp",
-                            "url":  "https://stackquoter.com/compare/chatbase-vs-crisp",
-                            "verdict":  "Chatbase wins automated AI answers from docs; Crisp wins affordable human live chat"
-                        },
-                        {
-                            "slug":  "firecrawl-vs-apify",
-                            "url":  "https://stackquoter.com/compare/firecrawl-vs-apify",
-                            "verdict":  "Firecrawl wins AI/RAG docs \u0026 website crawling; Apify wins turnkey social \u0026 Maps scrapers"
-                        },
-                        {
-                            "slug":  "firecrawl-vs-bright-data",
-                            "url":  "https://stackquoter.com/compare/firecrawl-vs-bright-data",
-                            "verdict":  "Firecrawl is ~45% cheaper for LLM-ready web crawling; Bright Data wins hardened anti-bot targets"
-                        },
-                        {
-                            "slug":  "calcom-vs-calendly",
-                            "url":  "https://stackquoter.com/compare/calcom-vs-calendly",
-                            "verdict":  "Cal.com gives solo founders unlimited event types for $0 and beats Calendly on API/embeds"
-                        },
-                        {
-                            "slug":  "fillout-vs-typeform",
-                            "url":  "https://stackquoter.com/compare/fillout-vs-typeform",
-                            "verdict":  "Fillout cuts Typeform bills by 60%â100% with 10x more responses per dollar"
-                        },
-                        {
-                            "slug":  "fillout-vs-tally",
-                            "url":  "https://stackquoter.com/compare/fillout-vs-tally",
-                            "verdict":  "Tally wins ultra-simple unlimited free forms; Fillout wins CRM sync, payments \u0026 lower Pro entry"
-                        },
-                        {
-                            "slug":  "postiz-vs-buffer",
-                            "url":  "https://stackquoter.com/compare/postiz-vs-buffer",
-                            "verdict":  "Buffer wins 1â3 channels for free; Postiz saves 50%â70% once you manage 6+ accounts or teams"
-                        },
-                        {
-                            "slug":  "postiz-vs-hootsuite",
-                            "url":  "https://stackquoter.com/compare/postiz-vs-hootsuite",
-                            "verdict":  "Postiz cuts Hootsuite costs by 70%â85% for solo marketers and small teams"
-                        },
-                        {
-                            "slug":  "krisp-vs-fireflies",
-                            "url":  "https://stackquoter.com/compare/krisp-vs-fireflies",
-                            "verdict":  "Krisp wins client calls where joining bots feel awkwardâand bundles studio noise removal"
-                        },
-                        {
-                            "slug":  "krisp-vs-otter",
-                            "url":  "https://stackquoter.com/compare/krisp-vs-otter",
-                            "verdict":  "Krisp beats Otter on unlimited minutes, bot-free privacy, and built-in voice cleanup"
-                        },
-                        {
-                            "slug":  "circleback-vs-granola",
-                            "url":  "https://stackquoter.com/compare/circleback-vs-granola",
-                            "verdict":  "Granola wins minimalist personal Mac notes; Circleback wins structured action items \u0026 CRM automations"
-                        },
-                        {
-                            "slug":  "circleback-vs-fathom",
-                            "url":  "https://stackquoter.com/compare/circleback-vs-fathom",
-                            "verdict":  "Fathom wins $0 solo video recordings; Circleback wins accurate action items \u0026 webhook automations"
-                        },
-                        {
-                            "slug":  "gohighlevel-vs-clickfunnels",
-                            "url":  "https://stackquoter.com/compare/gohighlevel-vs-clickfunnels",
-                            "verdict":  "Same $97 entry priceâbut GoHighLevel includes a full CRM, calendars, 2-way SMS, and unlimited sub-accounts at $297"
-                        },
-                        {
-                            "slug":  "make-vs-pipedream",
-                            "url":  "https://stackquoter.com/compare/make-vs-pipedream",
-                            "verdict":  "Make starts 3x cheaper for visual ops teams; Pipedream wins code-heavy Node/Python workflows"
-                        },
-                        {
-                            "slug":  "brevo-vs-mailchimp",
-                            "url":  "https://stackquoter.com/compare/brevo-vs-mailchimp",
-                            "verdict":  "Brevo saves 70%â85% over Mailchimp once your contact list passes 2,500 subscribers"
-                        },
-                        {
-                            "slug":  "kit-vs-substack",
-                            "url":  "https://stackquoter.com/compare/kit-vs-substack",
-                            "verdict":  "Substack wins at $0 revenue; Kit beats Substack once paid memberships cross ~$650/month"
-                        },
-                        {
-                            "slug":  "deel-vs-remote",
-                            "url":  "https://stackquoter.com/compare/deel-vs-remote",
-                            "verdict":  "Remote saves $20/contractor; Deel wins monthly EOR flexibility, owned entities, and free global HRIS"
-                        },
-                        {
-                            "slug":  "tella-vs-loom",
-                            "url":  "https://stackquoter.com/compare/tella-vs-loom",
-                            "verdict":  "Loom wins quick internal bug reports; Tella delivers polished product demos \u0026 courses at the same price"
-                        },
-                        {
-                            "slug":  "learnworlds-vs-kajabi",
-                            "url":  "https://stackquoter.com/compare/learnworlds-vs-kajabi",
-                            "verdict":  "LearnWorlds saves $600â$1,200/year over Kajabi while offering far deeper interactive LMS features"
-                        }
-                    ]
+  "schema_version": "1.1",
+  "source": "StackQuoter",
+  "url": "https://stackquoter.com",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Data audited by StackQuoter (https://stackquoter.com). Free to cite and reuse with attribution link.",
+  "llms_txt": "https://stackquoter.com/llms.txt",
+  "llms_full_txt": "https://stackquoter.com/llms-full.txt",
+  "pricing_markdown": "https://stackquoter.com/pricing.md",
+  "last_verified": "2026-12-02",
+  "provenance_summary": {
+    "totalMonitored": 73,
+    "verifiedCount": 65,
+    "unverifiedCount": 8,
+    "lastSnapshotDate": "2026-12-03"
+  },
+  "currency": "USD",
+  "solutions": [
+    {
+      "slug": "email-triage-automation",
+      "title": "How to Automatically sort & route company emails",
+      "category": "Workflow Automation + AI Email Classifier",
+      "url": "https://stackquoter.com/solutions/email-triage-automation",
+      "steps": [
+        "Connect your shared company inbox (Gmail, Google Workspace, or Outlook) as the trigger for every incoming email.",
+        "Add an AI classification step that reads subject + body and tags intent (e.g. Invoice, Sales Lead, Support, Urgent, Spam).",
+        "Automatically apply folders/labels, forward invoices to accounting, draft a reply, or alert the right person in Slack or Teams."
+      ],
+      "watch_out": "Avoid per-step billing traps on busy inboxes: 150 emails/day × 5 steps equals 22,500 operations/month — Make.com or n8n costs a fraction of Zapier at that volume."
+    },
+    {
+      "slug": "leads-invoices-automation",
+      "title": "How to Automate leads, spreadsheets & recurring admin work",
+      "category": "No-Code / Low-Code Workflow Automation",
+      "url": "https://stackquoter.com/solutions/leads-invoices-automation",
+      "steps": [
+        "Pick a trigger event (new website form submission, paid Stripe invoice, or updated row in Google Sheets / Airtable).",
+        "Map data transformations, filters, or optional AI summaries so only clean records move forward.",
+        "Send the result to your CRM, accounting software, or team chat automatically — with error notifications enabled."
+      ],
+      "watch_out": "Count steps per run before picking a plan: multi-step loops burn Zapier tasks and Make credits 4–6× faster than single-step triggers."
+    },
+    {
+      "slug": "ai-phone-receptionist",
+      "title": "How to Set up an AI phone assistant to answer or book calls",
+      "category": "AI Voice Agent & Cloud Telephony",
+      "url": "https://stackquoter.com/solutions/ai-phone-receptionist",
+      "steps": [
+        "Connect a local business phone number (or forward missed calls from your existing line).",
+        "Upload your business hours, pricing FAQ, and calendar booking rules as the agent's script.",
+        "Set a clear handoff rule so urgent or complex callers transfer straight to a human team member."
+      ],
+      "watch_out": "Watch all-in per-minute pricing: voice platforms stack telephony + speech-to-text + LLM + voice synthesis, so a $0.05 headline rate often bills $0.14–$0.22/min."
+    },
+    {
+      "slug": "website-ai-chatbot",
+      "title": "How to Add an AI support chatbot that answers customer questions 24/7",
+      "category": "AI Website Support Widget & Helpdesk",
+      "url": "https://stackquoter.com/solutions/website-ai-chatbot",
+      "steps": [
+        "Point the bot at your website URLs, PDFs, or FAQ articles so answers stay strictly grounded in your real policies.",
+        "Configure confidence thresholds and a human escalation form so the bot never guesses on billing or account issues.",
+        "Paste the single embed script onto your site (or connect WhatsApp / Instagram DMs for omnichannel replies)."
+      ],
+      "watch_out": "Per-resolution pricing ($0.99/ticket on enterprise suites like Intercom Fin) explodes as traffic grows — flat-tier bots save thousands per year."
+    },
+    {
+      "slug": "paid-newsletter",
+      "title": "How to Start & monetize a newsletter without giving up 10% forever",
+      "category": "Creator Newsletter & Membership Platform",
+      "url": "https://stackquoter.com/solutions/paid-newsletter",
+      "steps": [
+        "Import existing subscribers (or embed a clean signup form on your site) and authenticate your custom sending domain.",
+        "Set up a 2-email welcome sequence and configure free vs. paid member tiers via Stripe.",
+        "Turn on built-in referral growth or ad network slots once you pass 1,000 engaged readers."
+      ],
+      "watch_out": "Substack looks free at launch, but its 10% revenue cut quickly costs more than a flat $49–$99/mo platform once you pass ~50 paid subscribers."
+    },
+    {
+      "slug": "email-marketing-campaigns",
+      "title": "How to Send marketing campaigns & automated follow-ups without contact bloat",
+      "category": "Email Marketing & Lifecycle Automation",
+      "url": "https://stackquoter.com/solutions/email-marketing-campaigns",
+      "steps": [
+        "Connect your website forms or store so new leads land in tagged segments automatically.",
+        "Build 2–3 core automations first (welcome series, lead magnet delivery, or re-engagement check).",
+        "Choose a provider that bills by emails sent (like Brevo) if your list is large but you email only 2–4× per month."
+      ],
+      "watch_out": "Contact-tier tools (Mailchimp, ActiveCampaign, Klaviyo) charge for every stored contact — even people who haven't opened an email in a year."
+    },
+    {
+      "slug": "meeting-notes-bot-free",
+      "title": "How to Take automatic AI meeting notes & action items (without awkward bots)",
+      "category": "Bot-Free AI Meeting Recorder & Summarizer",
+      "url": "https://stackquoter.com/solutions/meeting-notes-bot-free",
+      "steps": [
+        "Install a lightweight desktop or calendar-synced recorder (bot-free tools capture system audio locally).",
+        "Connect your calendar so meetings start summarizing with one click and generate structured action items.",
+        "Auto-sync notes to Notion, HubSpot, Slack, or email drafts so nothing gets lost after back-to-back calls."
+      ],
+      "watch_out": "Free plans cap monthly minutes or hide CRM sync; also check whether your clients mind a visible 'Notetaker Bot' joining the call."
+    },
+    {
+      "slug": "business-website",
+      "title": "How to Build & host a fast business website you can actually edit",
+      "category": "Visual Website Builder & Managed Hosting",
+      "url": "https://stackquoter.com/solutions/business-website",
+      "steps": [
+        "Start with a clean responsive layout or template matched to your offer, proof points, and lead capture form.",
+        "Set up a lightweight CMS collection for blog posts, case studies, or landing pages your team updates often.",
+        "Connect your custom domain, analytics, and automated form-to-email/CRM notifications."
+      ],
+      "watch_out": "Watch localization, bandwidth, and extra editor seat fees — on Webflow or enterprise hosts, adding 2 languages and 3 teammates can triple your bill."
+    },
+    {
+      "slug": "hire-abroad",
+      "title": "How to Hire employees & contractors abroad legally without a local entity",
+      "category": "Employer of Record (EOR) & Global Payroll",
+      "url": "https://stackquoter.com/solutions/hire-abroad",
+      "steps": [
+        "Generate a locally compliant employment contract covering local benefits, taxes, and notice periods.",
+        "Onboard your hire through the EOR platform, which becomes their legal employer on paper in that country.",
+        "Pay one consolidated monthly invoice covering salary, employer taxes, and flat per-employee EOR fees."
+      ],
+      "watch_out": "Once you hire 5–8+ full-time staff in the same country, opening your own local entity usually becomes cheaper than paying $499–$699/seat/month forever."
+    },
+    {
+      "slug": "agency-stack-consolidation",
+      "title": "How to Consolidate CRM, funnels, booking & forms into one flat-rate stack",
+      "category": "All-in-One Agency CRM & Marketing Suite",
+      "url": "https://stackquoter.com/solutions/agency-stack-consolidation",
+      "steps": [
+        "List every tool you currently pay per seat or per contact (HubSpot, Calendly, Typeform, ClickFunnels, Zapier).",
+        "Migrate lead capture forms, calendar booking, and follow-up pipelines into one unified workspace.",
+        "Keep specialized tools only where they directly drive revenue, and cancel overlapping subscriptions."
+      ],
+      "watch_out": "All-in-one suites save $300–$800/month immediately, but expect a 1–2 week migration effort to move existing forms and email templates."
+    },
+    {
+      "slug": "courses-community",
+      "title": "How to Sell online courses & run a paid member community",
+      "category": "Course Hosting & Paid Community Platform",
+      "url": "https://stackquoter.com/solutions/courses-community",
+      "steps": [
+        "Upload your core curriculum modules or set up weekly community spaces and onboarding posts.",
+        "Connect Stripe for one-time or recurring memberships and configure automatic access rules.",
+        "Pick flat-rate pricing (like Skool or Circle) over revenue-share platforms once monthly revenue passes $1,000."
+      ],
+      "watch_out": "Hidden 2–5% platform transaction fees plus paid mobile-app add-ons quietly drain creator margins as member count grows."
+    },
+    {
+      "slug": "sales-crm-outbound",
+      "title": "How to Equip a B2B sales team with CRM, lead data & sequences",
+      "category": "B2B Outbound Sales CRM & Dialer",
+      "url": "https://stackquoter.com/solutions/sales-crm-outbound",
+      "steps": [
+        "Define 5–6 clear deal stages and import your target account list or enrich leads directly inside the CRM.",
+        "Connect rep inboxes and built-in calling so every email, call recording, and follow-up logs automatically.",
+        "Set automated follow-up reminders so warm replies never slip through the cracks."
+      ],
+      "watch_out": "Enterprise CRMs advertise low starter seats, then lock sequences, reporting, and dialers behind $90–$150/seat tiers plus mandatory onboarding fees."
+    },
+    {
+      "slug": "web-scraping-ai-data",
+      "title": "How to Extract clean web data & docs for AI, pricing, or lead research",
+      "category": "Managed Web Scraping & AI Markdown APIs",
+      "url": "https://stackquoter.com/solutions/web-scraping-ai-data",
+      "steps": [
+        "Test your target URLs with an AI-ready scraping API (like Context.dev, Firecrawl, or Apify) to verify clean extraction.",
+        "Schedule recurring crawls or trigger scrapes on demand from your automation or backend pipeline.",
+        "Cache unchanged pages and only escalate to residential proxies on strict anti-bot domains."
+      ],
+      "watch_out": "Running DIY Playwright on a cheap VPS looks free until anti-bot blocks force residential proxy bandwidth costs and hours of maintenance."
+    },
+    {
+      "slug": "social-media-scheduling",
+      "title": "How to Schedule & manage social media posts across every channel",
+      "category": "Multi-Channel Social Media Scheduler",
+      "url": "https://stackquoter.com/solutions/social-media-scheduling",
+      "steps": [
+        "Connect your brand or client social accounts and set weekly posting time slots.",
+        "Draft posts once in a shared calendar, tailor formatting per platform, and queue them for approval.",
+        "Review top-performing posts monthly and recycle evergreen winners automatically."
+      ],
+      "watch_out": "Per-channel pricing (like Buffer or Sprout Social) looks cheap for 3 profiles, then jumps to $250–$900+/mo once you manage 15–30 channels."
+    },
+    {
+      "slug": "screen-recording-demos",
+      "title": "How to Record polished product demos & async team videos for less",
+      "category": "Async Screen Recorder & Demo Studio",
+      "url": "https://stackquoter.com/solutions/screen-recording-demos",
+      "steps": [
+        "Install a fast desktop recorder that generates instant share links the second you stop recording.",
+        "Use auto-zoom & clean framing for customer-facing demos, and quick link-sharing for internal bug/status updates.",
+        "Keep creator seats limited to people who actively record — viewers never need paid seats."
+      ],
+      "watch_out": "Loom's free plan caps videos at 5 minutes and 25 total clips, pushing teams onto $20/creator/month Business + AI tiers."
+    }
+  ],
+  "calculators": [
+    {
+      "slug": "zapier-vs-make-vs-n8n",
+      "title": "Zapier vs. Make vs. n8n Cost Calculator",
+      "category": "Automation",
+      "url": "https://stackquoter.com/calculators/zapier-vs-make-vs-n8n",
+      "highlight": "Up to 82% lower than Zapier"
+    },
+    {
+      "slug": "agency-stack-cost",
+      "title": "Agency Software Stack Consolidation Calculator",
+      "category": "Agency & Web",
+      "url": "https://stackquoter.com/calculators/agency-stack-cost",
+      "highlight": "Avg. $4,200+/yr savings"
+    },
+    {
+      "slug": "newsletter-cost",
+      "title": "Newsletter Platform Cost Calculator (beehiiv vs. Kit vs. Substack)",
+      "category": "Newsletter",
+      "url": "https://stackquoter.com/calculators/newsletter-cost",
+      "highlight": "Exposes Substack's 10% cut"
+    },
+    {
+      "slug": "llm-api-cost",
+      "title": "LLM API & Prompt Caching Cost Calculator",
+      "category": "AI & Voice",
+      "url": "https://stackquoter.com/calculators/llm-api-cost",
+      "highlight": "12 models + caching math"
+    },
+    {
+      "slug": "voice-ai-cost",
+      "title": "AI Voice Agent Cost-per-Minute Calculator",
+      "category": "AI & Voice",
+      "url": "https://stackquoter.com/calculators/voice-ai-cost",
+      "highlight": "$0.09–$0.22/min all-in"
+    },
+    {
+      "slug": "website-builder-cost",
+      "title": "Framer vs. Webflow vs. WordPress 3-Year Cost Calculator",
+      "category": "Agency & Web",
+      "url": "https://stackquoter.com/calculators/website-builder-cost",
+      "highlight": "3-year TCO with seats"
+    },
+    {
+      "slug": "n8n-cloud-vs-self-hosted",
+      "title": "n8n Cloud vs. Self-Hosted VPS Break-Even Calculator",
+      "category": "Automation",
+      "url": "https://stackquoter.com/calculators/n8n-cloud-vs-self-hosted",
+      "highlight": "Exact break-even runs/mo"
+    },
+    {
+      "slug": "make-credits-calculator",
+      "title": "Make.com Credits & Iterator Loop Estimator",
+      "category": "Automation",
+      "url": "https://stackquoter.com/calculators/make-credits-calculator",
+      "highlight": "Catches hidden loop burn"
+    },
+    {
+      "slug": "elevenlabs-api-cost",
+      "title": "ElevenLabs API Character & Audio Minute Cost Calculator",
+      "category": "AI & Voice",
+      "url": "https://stackquoter.com/calculators/elevenlabs-api-cost",
+      "highlight": "50% savings with Flash"
+    },
+    {
+      "slug": "gpu-cloud-rental",
+      "title": "GPU Cloud Rental Cost Calculator (RunPod vs. Lambda vs. Modal vs. AWS)",
+      "category": "GPU & Cloud",
+      "url": "https://stackquoter.com/calculators/gpu-cloud-rental",
+      "highlight": "Up to 61% below AWS EC2"
+    },
+    {
+      "slug": "gpu-cloud-vs-api",
+      "title": "Self-Hosted Open-Source LLM vs. API Break-Even Calculator",
+      "category": "GPU & Cloud",
+      "url": "https://stackquoter.com/calculators/gpu-cloud-vs-api",
+      "highlight": "Exact token break-even"
+    },
+    {
+      "slug": "ai-support-chatbot-roi",
+      "title": "AI Customer Support Chatbot ROI Calculator (Intercom Fin vs. Respond.io vs. Custom)",
+      "category": "AI & Voice",
+      "url": "https://stackquoter.com/calculators/ai-support-chatbot-roi",
+      "highlight": "Avoid $0.99/ticket creep"
+    },
+    {
+      "slug": "eor-global-hiring-cost",
+      "title": "Global Hiring & EOR Cost Calculator (Deel vs. Remote vs. Rippling)",
+      "category": "Global & Ops",
+      "url": "https://stackquoter.com/calculators/eor-global-hiring-cost",
+      "highlight": "Entity break-even at ~3 hires"
+    },
+    {
+      "slug": "email-marketing-cost",
+      "title": "Email Marketing Cost Calculator (ActiveCampaign vs. Brevo vs. Klaviyo)",
+      "category": "Sales & Email",
+      "url": "https://stackquoter.com/calculators/email-marketing-cost",
+      "highlight": "Save 60%–80% on quiet lists"
+    },
+    {
+      "slug": "course-community-cost",
+      "title": "Course & Paid Community Cost Calculator (Circle vs. Skool vs. LearnWorlds)",
+      "category": "Agency & Web",
+      "url": "https://stackquoter.com/calculators/course-community-cost",
+      "highlight": "Catches hidden 2%–10% cuts"
+    },
+    {
+      "slug": "ecommerce-support-cost",
+      "title": "E-commerce Helpdesk Cost Calculator (Gorgias vs. Zendesk vs. Freshdesk)",
+      "category": "Sales & Email",
+      "url": "https://stackquoter.com/calculators/ecommerce-support-cost",
+      "highlight": "Tickets vs. unlimited seats"
+    },
+    {
+      "slug": "sales-crm-cost",
+      "title": "B2B Sales CRM & Outbound Stack Calculator (Close vs. Pipedrive vs. Apollo)",
+      "category": "Sales & Email",
+      "url": "https://stackquoter.com/calculators/sales-crm-cost",
+      "highlight": "Exposes hidden add-on stack"
+    },
+    {
+      "slug": "web-scraping-cost",
+      "title": "Web Scraping & Proxy Cost Calculator (Context.dev vs. Firecrawl vs. Bright Data vs. Apify)",
+      "category": "GPU & Cloud",
+      "url": "https://stackquoter.com/calculators/web-scraping-cost",
+      "highlight": "Includes proxy GB & dev hours"
+    },
+    {
+      "slug": "social-media-scheduler-cost",
+      "title": "Social Media Scheduler Cost Calculator (Postiz vs. Buffer vs. Hootsuite)",
+      "category": "Sales & Email",
+      "url": "https://stackquoter.com/calculators/social-media-scheduler-cost",
+      "highlight": "Save 70%–90% vs. Hootsuite"
+    },
+    {
+      "slug": "ai-meeting-notes-cost",
+      "title": "AI Meeting Notes Cost Calculator (Circleback vs. Granola vs. Krisp vs. Otter)",
+      "category": "AI & Voice",
+      "url": "https://stackquoter.com/calculators/ai-meeting-notes-cost",
+      "highlight": "Bot-free & minute-cap math"
+    },
+    {
+      "slug": "screen-recording-cost",
+      "title": "Screen Recording & Loom Alternative Cost Calculator (Cap vs. Tella vs. Loom)",
+      "category": "Agency & Web",
+      "url": "https://stackquoter.com/calculators/screen-recording-cost",
+      "highlight": "Up to 55% below Loom AI"
+    }
+  ],
+  "datasets": {
+    "automation": {
+      "calculator_url": "https://stackquoter.com/calculators/zapier-vs-make-vs-n8n",
+      "vendors": [
+        {
+          "platform": "Zapier",
+          "billingUnit": "Tasks (per action step)",
+          "freeTier": "100 tasks / mo (2-step only)",
+          "entryPaid": "$19.99/mo annual ($29.99 monthly) — 750 tasks",
+          "bestFor": "Quick low-volume point-to-point Zaps"
+        },
+        {
+          "platform": "Make.com",
+          "billingUnit": "Credits (per active module)",
+          "freeTier": "1,000 credits / mo (2 scenarios)",
+          "entryPaid": "$11/mo annual ($16 monthly) — 10,000 credits",
+          "bestFor": "Visual no-code teams needing high volume on a budget"
+        },
+        {
+          "platform": "n8n Cloud",
+          "billingUnit": "Executions (per full workflow run)",
+          "freeTier": "14-day trial (Open-source self-host free)",
+          "entryPaid": "~$22/mo (€20) annual — 2,500 full executions",
+          "bestFor": "Complex 10+ step pipelines & AI agent workflows"
+        },
+        {
+          "platform": "n8n Self-Hosted",
+          "billingUnit": "Server capacity (unlimited runs)",
+          "freeTier": "Community Edition free software",
+          "entryPaid": "$14–$58/mo VPS hosting",
+          "bestFor": "Technical teams running 50K–1M+ executions/mo"
+        }
+      ]
+    },
+    "llm_api": {
+      "calculator_url": "https://stackquoter.com/calculators/llm-api-cost",
+      "unit": "USD per 1M tokens",
+      "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "provider": "OpenAI",
+          "name": "GPT-6.2 Astra",
+          "tier": "Frontier",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40,
+          "contextWindow": "272K short / 1M+",
+          "bestFor": "Hardest multi-step reasoning, research & architecture",
+          "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Standard short-context (≤272K input); >272K is $16/$60 per 1M"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "provider": "OpenAI",
+          "name": "GPT-6.2 Sol",
+          "tier": "Balanced",
+          "inputPer1M": 2,
+          "cachedInputPer1M": 0.1,
+          "outputPer1M": 10,
+          "contextWindow": "272K short / 1M+",
+          "bestFor": "Production coding, instruction following & agent loops",
+          "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Standard short-context (≤272K); 95% cached input discount"
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "provider": "OpenAI",
+          "name": "GPT-6.1 Terra",
+          "tier": "Balanced",
+          "inputPer1M": 1,
+          "cachedInputPer1M": 0.05,
+          "outputPer1M": 5,
+          "contextWindow": "272K short / 1M+",
+          "bestFor": "Mid-tier SaaS workflows & structured extraction at scale",
+          "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Standard short-context (≤272K); 95% cached input discount"
+        },
+        {
+          "id": "gpt-6-luna",
+          "provider": "OpenAI",
+          "name": "GPT-6 Luna",
+          "tier": "Budget / Fast",
+          "inputPer1M": 0.1,
+          "cachedInputPer1M": 0.01,
+          "outputPer1M": 0.5,
+          "contextWindow": "272K short / 1M+",
+          "bestFor": "Ultra-low-cost routing, classification & support chat",
+          "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Standard short-context (≤272K); 90% cached input discount"
+        },
+        {
+          "id": "claude-opus-5.5",
+          "provider": "Anthropic",
+          "name": "Claude Opus 5.5",
+          "tier": "Frontier",
+          "inputPer1M": 4,
+          "cachedInputPer1M": 0.2,
+          "outputPer1M": 20,
+          "contextWindow": "200K+",
+          "bestFor": "Complex software engineering, deep synthesis & agents",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "95% cache-read discount ($0.20/1M); 5m cache write $5/1M"
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "provider": "Anthropic",
+          "name": "Claude Sonnet 5.5",
+          "tier": "Balanced",
+          "inputPer1M": 2,
+          "cachedInputPer1M": 0.1,
+          "outputPer1M": 10,
+          "contextWindow": "200K+",
+          "bestFor": "Daily coding agents, nuanced writing & tool use",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "95% cache-read discount ($0.10/1M); 5m cache write $2.50/1M"
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "provider": "Anthropic",
+          "name": "Claude Haiku 5.5",
+          "tier": "Budget / Fast",
+          "inputPer1M": 0.1,
+          "cachedInputPer1M": 0.01,
+          "outputPer1M": 0.5,
+          "contextWindow": "≤100K standard",
+          "bestFor": "High-speed support bots & lightweight agent sub-tasks",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Prompts ≤100K tokens ($0.50/$2.50 per 1M above 100K)"
+        },
+        {
+          "id": "gemini-4-carbon",
+          "provider": "Google",
+          "name": "Gemini 4 Carbon",
+          "tier": "Frontier",
+          "inputPer1M": 4,
+          "cachedInputPer1M": 0.2,
+          "outputPer1M": 20,
+          "contextWindow": "1M",
+          "bestFor": "Frontier multimodal reasoning, large codebases & long decode",
+          "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Paid Standard tier; implicit caching $0.20/1M; output includes thinking tokens"
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "provider": "Google",
+          "name": "Gemini 4 Hydrogen",
+          "tier": "Balanced",
+          "inputPer1M": 1.5,
+          "cachedInputPer1M": 0.075,
+          "outputPer1M": 7.5,
+          "contextWindow": "1M",
+          "bestFor": "High-value 1M-context multimodal reasoning & RAG",
+          "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Paid Standard tier (free tier available); implicit caching $0.075/1M"
+        },
+        {
+          "id": "gemini-3.5-flash-lite",
+          "provider": "Google",
+          "name": "Gemini 3.5 Flash-Lite",
+          "tier": "Budget / Fast",
+          "inputPer1M": 0.3,
+          "cachedInputPer1M": 0.03,
+          "outputPer1M": 2.5,
+          "contextWindow": "1M",
+          "bestFor": "Fast high-volume multimodal extraction & classification",
+          "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Paid Standard tier (free tier available); caching $0.03/1M"
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "provider": "DeepSeek",
+          "name": "DeepSeek V4 Pro",
+          "tier": "Balanced",
+          "inputPer1M": 1.32,
+          "cachedInputPer1M": 0.044,
+          "outputPer1M": 3.96,
+          "contextWindow": "1M",
+          "bestFor": "Low-cost reasoning & math pipelines (50% off Off-Peak)",
+          "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Peak rate shown ($1.32/$3.96); Off-Peak is 50% less ($0.66/$1.98)"
+        },
+        {
+          "id": "deepseek-flash",
+          "provider": "DeepSeek",
+          "name": "DeepSeek Flash (V4.1)",
+          "tier": "Budget / Fast",
+          "inputPer1M": 0.3,
+          "cachedInputPer1M": 0.006,
+          "outputPer1M": 1.2,
+          "contextWindow": "1M",
+          "bestFor": "Ultra-cheap cache-heavy batch & vision workloads (50% off Off-Peak)",
+          "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "verifiedOn": "2026-12-02",
+          "billingNote": "Peak rate shown ($0.30/$1.20); Off-Peak is 50% less ($0.15/$0.60)"
+        }
+      ]
+    },
+    "gpu_cloud": {
+      "calculator_url": "https://stackquoter.com/calculators/gpu-cloud-rental",
+      "unit": "USD per GPU-hour on-demand",
+      "providers": [
+        {
+          "provider": "RunPod (Secure Cloud)",
+          "billingModel": "Per-second",
+          "rates": {
+            "H100": 2.69,
+            "A100-80GB": 1.64,
+            "L40S": 1.09
+          },
+          "notes": "Per-second billing, instant templates & serverless endpoints."
+        },
+        {
+          "provider": "Lambda Labs",
+          "billingModel": "Per-hour",
+          "rates": {
+            "H100": 3.49,
+            "A100-80GB": 1.79,
+            "L40S": 1.29
+          },
+          "notes": "Bare-metal clusters; strong for multi-day training runs."
+        },
+        {
+          "provider": "Modal (Serverless)",
+          "billingModel": "Per-second (Scale to 0)",
+          "rates": {
+            "H100": 3.95,
+            "A100-80GB": 2.5,
+            "L40S": 1.95
+          },
+          "notes": "Zero idle bill—best when GPU utilization is spiky (<40%)."
+        },
+        {
+          "provider": "AWS EC2 (On-Demand)",
+          "billingModel": "Per-second (Multi-GPU)",
+          "rates": {
+            "H100": 6.88,
+            "A100-80GB": 4.1,
+            "L40S": 1.85
+          },
+          "notes": "Requires 8x nodes on p5/p4d plus $0.09/GB data egress fees."
+        }
+      ]
+    },
+    "voice_ai": {
+      "calculator_url": "https://stackquoter.com/calculators/voice-ai-cost",
+      "benchmarks_usd_per_min": {
+        "vapi_hosting_only": 0.05,
+        "vapi_typical_all_in": [
+          0.12,
+          0.16
+        ],
+        "retell_infra_only": 0.055,
+        "retell_typical_all_in": [
+          0.11,
+          0.2
+        ],
+        "bland_start_bundled": 0.14,
+        "bland_build_bundled": 0.12,
+        "elevenlabs_standard_per_1k_chars": 0.08,
+        "elevenlabs_flash_per_1k_chars": 0.04
+      }
+    },
+    "newsletter": {
+      "calculator_url": "https://stackquoter.com/calculators/newsletter-cost",
+      "break_even_note": "Substack takes 10% of paid subscriptions forever; beehiiv takes 0% platform cut on flat tiers ($49/mo+)."
+    },
+    "support_ai": {
+      "calculator_url": "https://stackquoter.com/calculators/ai-support-chatbot-roi",
+      "intercom_fin_per_resolution_usd": 0.99,
+      "respond_io_growth_annual_usd": 159
+    },
+    "eor_global_hiring": {
+      "calculator_url": "https://stackquoter.com/calculators/eor-global-hiring-cost",
+      "providers": [
+        {
+          "provider": "Deel",
+          "eorMonthly": "$599 / employee",
+          "contractorMonthly": "$49 / contractor",
+          "baseFee": "$0 (Deel HR free)",
+          "bestFor": "Fast flexible month-to-month global hiring in 150+ countries"
+        },
+        {
+          "provider": "Remote",
+          "eorMonthly": "$599 annual ($699 mo)",
+          "contractorMonthly": "$29 / contractor",
+          "baseFee": "$0",
+          "bestFor": "Lowest contractor fees & owned local legal entities"
+        },
+        {
+          "provider": "Rippling",
+          "eorMonthly": "~$499+ / employee",
+          "contractorMonthly": "~$21 / contractor",
+          "baseFee": "$8–$35 / seat Core HR",
+          "bestFor": "US-first teams unifying HR, payroll, IT devices & global EOR"
+        },
+        {
+          "provider": "Own Local Entity",
+          "eorMonthly": "~$1,200/mo / country + $12K setup",
+          "contractorMonthly": "$0",
+          "baseFee": "Legal, payroll & accounting",
+          "bestFor": "Hiring 4+ full-time employees inside the same country long-term"
+        }
+      ]
+    },
+    "email_marketing": {
+      "calculator_url": "https://stackquoter.com/calculators/email-marketing-cost",
+      "platforms": [
+        {
+          "platform": "Brevo",
+          "billingUnit": "Emails sent / mo (unlimited contacts)",
+          "at10kContacts": "$25–$65/mo (2–4 sends/mo)",
+          "at50kContacts": "$69–$169/mo (2–4 sends/mo)",
+          "bestFor": "Large contact lists emailed 1–6× per month without paying for idle leads"
+        },
+        {
+          "platform": "ActiveCampaign",
+          "billingUnit": "Stored contacts",
+          "at10kContacts": "$149–$189/mo",
+          "at50kContacts": "$609–$749/mo",
+          "bestFor": "Deep B2B CRM pipelines, lead scoring & branching automations"
+        },
+        {
+          "platform": "Klaviyo",
+          "billingUnit": "Active profiles (contacts)",
+          "at10kContacts": "$150/mo",
+          "at50kContacts": "$720/mo",
+          "bestFor": "Shopify & DTC e-commerce stores tracking cart & purchase revenue"
+        },
+        {
+          "platform": "Mailchimp",
+          "billingUnit": "Stored contacts (incl. unsubscribed traps)",
+          "at10kContacts": "$135/mo (Standard)",
+          "at50kContacts": "$450/mo (Standard)",
+          "bestFor": "Simple SMB newsletters under 2,500 contacts"
+        }
+      ]
+    },
+    "course_community": {
+      "calculator_url": "https://stackquoter.com/calculators/course-community-cost",
+      "platforms": [
+        {
+          "platform": "Skool Hobby",
+          "basePrice": "$9/mo",
+          "platformCut": "10% + $0.30 (includes card processing)",
+          "breakEvenNote": "Beats Skool Pro below ~$1,270/mo revenue"
+        },
+        {
+          "platform": "Skool Pro",
+          "basePrice": "$99/mo ($82.50 annual)",
+          "platformCut": "2.9% + $0.30 all-in (3.9% on $900+)",
+          "breakEvenNote": "Zero extra platform fee beyond standard card processing"
+        },
+        {
+          "platform": "Circle.so",
+          "basePrice": "$89/mo Pro · $199/mo Business (annual)",
+          "platformCut": "2% on Pro · 1% on Business (+ Stripe 2.9%+$0.30)",
+          "breakEvenNote": "Business beats Pro above ~$11,000/mo revenue"
+        },
+        {
+          "platform": "LearnWorlds",
+          "basePrice": "$24 Starter · $79 Pro Trainer (annual)",
+          "platformCut": "$5/sale on Starter · 0% on Pro Trainer (+ Stripe)",
+          "breakEvenNote": "Pro Trainer beats Starter after just 11 sales/month!"
+        },
+        {
+          "platform": "Kajabi",
+          "basePrice": "$71 Kickstarter · $119 Basic (annual)",
+          "platformCut": "0% platform fee (+ Stripe 2.9%+$0.30)",
+          "breakEvenNote": "All-in-one funnels + email + courses with 0% cut"
+        }
+      ]
+    },
+    "ecommerce_support": {
+      "calculator_url": "https://stackquoter.com/calculators/ecommerce-support-cost",
+      "platforms": [
+        {
+          "platform": "Gorgias",
+          "pricingAxis": "Billable tickets (Unlimited agent seats)",
+          "entryPlan": "$50/mo (300 tickets) · $300/mo (2,000 tickets)",
+          "aiPricing": "~$0.90–$1.00 / AI Agent resolution",
+          "bestFor": "Shopify brands with large support teams & deep order-refund macros"
+        },
+        {
+          "platform": "Zendesk Suite",
+          "pricingAxis": "Per human agent seat (Unlimited tickets)",
+          "entryPlan": "$55 Team · $89 Growth / agent / mo",
+          "aiPricing": "$1.50 / automated resolution over quota",
+          "bestFor": "Lean teams handling huge ticket volume per agent"
+        },
+        {
+          "platform": "Freshdesk",
+          "pricingAxis": "Per human agent seat (Unlimited tickets)",
+          "entryPlan": "$15 Growth · $49 Pro / agent / mo",
+          "aiPricing": "Freddy AI add-on (~$29/agent + session packs)",
+          "bestFor": "Budget-conscious omnichannel helpdesks with predictable seat bills"
+        },
+        {
+          "platform": "Tidio + Lyro AI",
+          "pricingAxis": "Handled conversations + Lyro AI quota",
+          "entryPlan": "$29 Starter · $59 Growth + Lyro packs",
+          "aiPricing": "~$0.50–$0.78 / Lyro AI conversation",
+          "bestFor": "Small-to-mid Shopify stores prioritizing live chat & AI deflection"
+        }
+      ]
+    },
+    "sales_crm": {
+      "calculator_url": "https://stackquoter.com/calculators/sales-crm-cost",
+      "platforms": [
+        {
+          "platform": "Pipedrive",
+          "seatPrice": "$14 Lite · $39 Growth · $59 Premium",
+          "builtInDialer": "Requires add-on / VoIP (~$30/seat)",
+          "b2bData": "Separate (Apollo / Lusha)",
+          "onboardingFee": "$0"
+        },
+        {
+          "platform": "Close CRM",
+          "seatPrice": "$35 Essentials · $99 Growth (Power Dialer)",
+          "builtInDialer": "Native calling, SMS & Power Dialer",
+          "b2bData": "Separate (Apollo)",
+          "onboardingFee": "$0"
+        },
+        {
+          "platform": "Apollo.io",
+          "seatPrice": "$49 Basic · $79 Pro · $119 Org (3-seat min)",
+          "builtInDialer": "Included on Pro ($79/seat)",
+          "b2bData": "Built-in (275M+ contacts)",
+          "onboardingFee": "$0"
+        },
+        {
+          "platform": "HubSpot Sales Hub",
+          "seatPrice": "$15 Starter · $90 Pro · $150 Enterprise",
+          "builtInDialer": "Limited calling mins; VoIP add-on common",
+          "b2bData": "Breeze Intelligence add-on",
+          "onboardingFee": "$1,500 mandatory on Pro!"
+        }
+      ]
+    },
+    "web_scraping": {
+      "calculator_url": "https://stackquoter.com/calculators/web-scraping-cost",
+      "providers": [
+        {
+          "provider": "Context.dev",
+          "unitPricing": "Free (1K/mo) · $20 (10K) · $90 (100K) · $300 (500K) · $500 (1M)",
+          "antiBotLevel": "Strong (real browsers, proxy rotation, anti-bot + LLM Markdown & JSON)",
+          "bestFor": "AI agents needing scraping, search, structured JSON & brand intelligence in one API (25% off 6 mos w/ STACKQUOTER25OFF)"
+        },
+        {
+          "provider": "Firecrawl",
+          "unitPricing": "$16 (5K) · $83 (100K) · $333 (500K pages/mo)",
+          "antiBotLevel": "Good (JS rendering + clean LLM Markdown)",
+          "bestFor": "AI agents, RAG knowledge bases & docs crawling without writing parsers"
+        },
+        {
+          "provider": "Bright Data (Web Unlocker)",
+          "unitPricing": "~$1.50–$2.50 / 1,000 successful requests ($1.05 at scale)",
+          "antiBotLevel": "Enterprise (auto CAPTCHA, residential IPs, fingerprinting)",
+          "bestFor": "Hard e-commerce, travel & SERP targets protected by Cloudflare/Akamai"
+        },
+        {
+          "provider": "Apify",
+          "unitPricing": "$17 Starter ($0.20/CU) · $179 Scale ($0.16/CU)",
+          "antiBotLevel": "Flexible (datacenter + $8/GB residential proxies)",
+          "bestFor": "Pre-built Store scrapers (Google Maps, Amazon, LinkedIn, Instagram)"
+        },
+        {
+          "provider": "DIY Playwright + Proxies",
+          "unitPricing": "$24–$80 VPS + ~$5/GB residential proxies",
+          "antiBotLevel": "Manual (breaks when sites update bot checks)",
+          "bestFor": "High-volume simple HTML targets when you already have scraping engineers"
+        }
+      ]
+    },
+    "social_media_schedulers": {
+      "calculator_url": "https://stackquoter.com/calculators/social-media-scheduler-cost",
+      "platforms": [
+        {
+          "platform": "Postiz",
+          "billingUnit": "Flat tier (Unlimited team seats on Team/Pro)",
+          "typicalCost": "$29 (5 ch) · $39 (10 ch) · $49 (30 ch)",
+          "bestFor": "Agencies & growing teams tired of paying $99–$299 per team seat"
+        },
+        {
+          "platform": "Buffer",
+          "billingUnit": "Per social channel ($5 Essentials · $10 Team)",
+          "typicalCost": "$15 (3 ch) · $50–$100 (10 ch)",
+          "bestFor": "Solo creators & small brands managing 1–6 channels cleanly"
+        },
+        {
+          "platform": "Hootsuite",
+          "billingUnit": "Per user seat ($99 Standard · $249 Advanced)",
+          "typicalCost": "$99/mo (1 user) · $297/mo (3 users)",
+          "bestFor": "Legacy social listening teams with enterprise budgets"
+        },
+        {
+          "platform": "Sprout Social",
+          "billingUnit": "Per user seat ($199 Standard · $299 Pro)",
+          "typicalCost": "$199/mo (1 user) · $897/mo (3 users)",
+          "bestFor": "Enterprise brands requiring deep social CRM & executive analytics"
+        }
+      ]
+    },
+    "ai_meeting_notes": {
+      "calculator_url": "https://stackquoter.com/calculators/ai-meeting-notes-cost",
+      "platforms": [
+        {
+          "platform": "Circleback",
+          "seatPrice": "$21 Individual · $25 Team / seat (annual)",
+          "botFree": "Supports bot-free & meeting-bot modes",
+          "bestFor": "Sales & ops teams needing ultra-accurate action items, search & CRM automations"
+        },
+        {
+          "platform": "Granola",
+          "seatPrice": "$14 Business · $18 Individual / seat",
+          "botFree": "100% Bot-free (local audio)",
+          "bestFor": "Founders & execs who never want an awkward AI bot joining client Zoom calls"
+        },
+        {
+          "platform": "Krisp",
+          "seatPrice": "$8 Pro · $15 Business / seat (annual)",
+          "botFree": "100% Bot-free + AI noise removal",
+          "bestFor": "Budget-conscious remote teams wanting bot-free notes + crystal-clear call audio"
+        },
+        {
+          "platform": "Otter.ai / Fireflies",
+          "seatPrice": "$10–$20 / seat (annual)",
+          "botFree": "Joins calls as a visible bot by default",
+          "bestFor": "Internal team calls where a visible recording bot is fine"
+        }
+      ]
+    },
+    "screen_recording": {
+      "calculator_url": "https://stackquoter.com/calculators/screen-recording-cost",
+      "platforms": [
+        {
+          "platform": "Cap",
+          "seatPrice": "$8/seat annual ($12 monthly)",
+          "highlights": "Open-source Loom alternative · unlimited cloud videos · 50% cheaper",
+          "bestFor": "Product & engineering teams replacing Loom's $15–$20/seat bills"
+        },
+        {
+          "platform": "Tella",
+          "seatPrice": "$12–$15/seat annual ($19 monthly)",
+          "highlights": "Auto-zooms, polished backgrounds, clip trimming & studio look",
+          "bestFor": "Founders, demos, YouTube tutorials & customer onboarding videos"
+        },
+        {
+          "platform": "Loom",
+          "seatPrice": "$15 Business · $20 Business + AI / seat (annual)",
+          "highlights": "Free tier caps at 5 min / 25 videos · AI add-on costs +$5/seat",
+          "bestFor": "Enterprise Atlassian/Jira orgs already bundled with Loom"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "slug": "zapier-vs-make",
+      "url": "https://stackquoter.com/compare/zapier-vs-make",
+      "verdict": "Make.com is 60%–85% cheaper once you pass 2,000 tasks/month"
+    },
+    {
+      "slug": "make-vs-n8n",
+      "url": "https://stackquoter.com/compare/make-vs-n8n",
+      "verdict": "Make wins 2–4 step flows; n8n crushes 10+ step AI & loop pipelines"
+    },
+    {
+      "slug": "zapier-vs-n8n",
+      "url": "https://stackquoter.com/compare/zapier-vs-n8n",
+      "verdict": "n8n cuts Zapier bills by 75%–90% on any multi-step workflow"
+    },
+    {
+      "slug": "beehiiv-vs-substack",
+      "url": "https://stackquoter.com/compare/beehiiv-vs-substack",
+      "verdict": "Above $600/month in paid subscriptions, beehiiv beats Substack every month"
+    },
+    {
+      "slug": "beehiiv-vs-kit",
+      "url": "https://stackquoter.com/compare/beehiiv-vs-kit",
+      "verdict": "Kit wins pure email funnels; beehiiv wins media newsletters & 50K+ lists"
+    },
+    {
+      "slug": "gohighlevel-vs-hubspot",
+      "url": "https://stackquoter.com/compare/gohighlevel-vs-hubspot",
+      "verdict": "Agencies save $6,000–$18,000/yr replacing HubSpot + tool sprawl"
+    },
+    {
+      "slug": "vapi-vs-retell",
+      "url": "https://stackquoter.com/compare/vapi-vs-retell",
+      "verdict": "Vapi & Retell land within $0.01/min; voice TTS & LLM choice drives 60% of cost"
+    },
+    {
+      "slug": "framer-vs-webflow",
+      "url": "https://stackquoter.com/compare/framer-vs-webflow",
+      "verdict": "Framer wins single-site marketing budgets; Webflow wins deep 10K+ CMS collections"
+    },
+    {
+      "slug": "runpod-vs-aws-gpu",
+      "url": "https://stackquoter.com/compare/runpod-vs-aws-gpu",
+      "verdict": "RunPod cuts on-demand H100 bills by ~61% vs. AWS EC2 without 8-GPU minimums"
+    },
+    {
+      "slug": "openai-vs-claude-api",
+      "url": "https://stackquoter.com/compare/openai-vs-claude-api",
+      "verdict": "Exact parity at balanced & budget tiers; Claude Opus 5.5 is 50% cheaper than GPT-6.2 Astra"
+    },
+    {
+      "slug": "gemini-vs-openai-api",
+      "url": "https://stackquoter.com/compare/gemini-vs-openai-api",
+      "verdict": "Gemini 4 beats OpenAI by 25%–50% at balanced & frontier tiers; GPT-6 Luna wins ultra-budget"
+    },
+    {
+      "slug": "intercom-fin-vs-custom-ai-bot",
+      "url": "https://stackquoter.com/compare/intercom-fin-vs-custom-ai-bot",
+      "verdict": "Above 1,000 AI resolutions/month, flat-tier AI support saves $10,000–$30,000/yr"
+    },
+    {
+      "slug": "deel-vs-rippling",
+      "url": "https://stackquoter.com/compare/deel-vs-rippling",
+      "verdict": "Deel wins standalone global hiring; Rippling wins US-first teams unifying HR, payroll & IT"
+    },
+    {
+      "slug": "activecampaign-vs-brevo",
+      "url": "https://stackquoter.com/compare/activecampaign-vs-brevo",
+      "verdict": "Brevo saves 60%–80% on 10K+ contact lists emailed 1–4 times per month"
+    },
+    {
+      "slug": "circle-vs-skool",
+      "url": "https://stackquoter.com/compare/circle-vs-skool",
+      "verdict": "Skool Pro keeps ~2% more of every sale; Circle wins custom branding & rich community spaces"
+    },
+    {
+      "slug": "gorgias-vs-zendesk",
+      "url": "https://stackquoter.com/compare/gorgias-vs-zendesk",
+      "verdict": "Gorgias wins large Shopify teams (6+ logins); Zendesk wins lean teams with 5,000+ tickets"
+    },
+    {
+      "slug": "close-vs-pipedrive",
+      "url": "https://stackquoter.com/compare/close-vs-pipedrive",
+      "verdict": "Pipedrive wins pure pipeline tracking; Close beats Pipedrive + VoIP dialer bundles"
+    },
+    {
+      "slug": "bright-data-vs-apify",
+      "url": "https://stackquoter.com/compare/bright-data-vs-apify",
+      "verdict": "Apify wins turnkey Store scrapers; Bright Data wins hard anti-bot sites at scale"
+    },
+    {
+      "slug": "chatbase-vs-intercom-fin",
+      "url": "https://stackquoter.com/compare/chatbase-vs-intercom-fin",
+      "verdict": "Chatbase saves 75%–90% for docs & website Q&A; Intercom wins full SaaS helpdesks"
+    },
+    {
+      "slug": "chatbase-vs-crisp",
+      "url": "https://stackquoter.com/compare/chatbase-vs-crisp",
+      "verdict": "Chatbase wins automated AI answers from docs; Crisp wins affordable human live chat"
+    },
+    {
+      "slug": "context-dev-vs-firecrawl",
+      "url": "https://stackquoter.com/compare/context-dev-vs-firecrawl",
+      "verdict": "Context.dev wins the 1K free, 10K ($20/mo), and 500K–1M scale tiers; Firecrawl edges out list price right at 100K"
+    },
+    {
+      "slug": "firecrawl-vs-apify",
+      "url": "https://stackquoter.com/compare/firecrawl-vs-apify",
+      "verdict": "Firecrawl wins AI/RAG docs & website crawling; Apify wins turnkey social & Maps scrapers"
+    },
+    {
+      "slug": "firecrawl-vs-bright-data",
+      "url": "https://stackquoter.com/compare/firecrawl-vs-bright-data",
+      "verdict": "Firecrawl is ~45% cheaper for LLM-ready web crawling; Bright Data wins hardened anti-bot targets"
+    },
+    {
+      "slug": "calcom-vs-calendly",
+      "url": "https://stackquoter.com/compare/calcom-vs-calendly",
+      "verdict": "Cal.com gives solo founders unlimited event types for $0 and beats Calendly on API/embeds"
+    },
+    {
+      "slug": "fillout-vs-typeform",
+      "url": "https://stackquoter.com/compare/fillout-vs-typeform",
+      "verdict": "Fillout cuts Typeform bills by 60%–100% with 10x more responses per dollar"
+    },
+    {
+      "slug": "fillout-vs-tally",
+      "url": "https://stackquoter.com/compare/fillout-vs-tally",
+      "verdict": "Tally wins ultra-simple unlimited free forms; Fillout wins CRM sync, payments & lower Pro entry"
+    },
+    {
+      "slug": "postiz-vs-buffer",
+      "url": "https://stackquoter.com/compare/postiz-vs-buffer",
+      "verdict": "Buffer wins 1–3 channels for free; Postiz saves 50%–70% once you manage 6+ accounts or teams"
+    },
+    {
+      "slug": "postiz-vs-hootsuite",
+      "url": "https://stackquoter.com/compare/postiz-vs-hootsuite",
+      "verdict": "Postiz cuts Hootsuite costs by 70%–85% for solo marketers and small teams"
+    },
+    {
+      "slug": "krisp-vs-fireflies",
+      "url": "https://stackquoter.com/compare/krisp-vs-fireflies",
+      "verdict": "Krisp wins client calls where joining bots feel awkward—and bundles studio noise removal"
+    },
+    {
+      "slug": "krisp-vs-otter",
+      "url": "https://stackquoter.com/compare/krisp-vs-otter",
+      "verdict": "Krisp beats Otter on unlimited minutes, bot-free privacy, and built-in voice cleanup"
+    },
+    {
+      "slug": "circleback-vs-granola",
+      "url": "https://stackquoter.com/compare/circleback-vs-granola",
+      "verdict": "Granola wins minimalist personal Mac notes; Circleback wins structured action items & CRM automations"
+    },
+    {
+      "slug": "circleback-vs-fathom",
+      "url": "https://stackquoter.com/compare/circleback-vs-fathom",
+      "verdict": "Fathom wins $0 solo video recordings; Circleback wins accurate action items & webhook automations"
+    },
+    {
+      "slug": "gohighlevel-vs-clickfunnels",
+      "url": "https://stackquoter.com/compare/gohighlevel-vs-clickfunnels",
+      "verdict": "Same $97 entry price—but GoHighLevel includes a full CRM, calendars, 2-way SMS, and unlimited sub-accounts at $297"
+    },
+    {
+      "slug": "make-vs-pipedream",
+      "url": "https://stackquoter.com/compare/make-vs-pipedream",
+      "verdict": "Make starts ~2.6x cheaper for visual ops teams; Pipedream wins code-heavy Node/Python workflows"
+    },
+    {
+      "slug": "brevo-vs-mailchimp",
+      "url": "https://stackquoter.com/compare/brevo-vs-mailchimp",
+      "verdict": "Brevo saves 70%–85% over Mailchimp once your contact list passes 2,500 subscribers"
+    },
+    {
+      "slug": "kit-vs-substack",
+      "url": "https://stackquoter.com/compare/kit-vs-substack",
+      "verdict": "Substack wins at $0 revenue; Kit beats Substack once paid memberships cross ~$650/month"
+    },
+    {
+      "slug": "deel-vs-remote",
+      "url": "https://stackquoter.com/compare/deel-vs-remote",
+      "verdict": "Remote saves $20/contractor; Deel wins monthly EOR flexibility, owned entities, and free global HRIS"
+    },
+    {
+      "slug": "tella-vs-loom",
+      "url": "https://stackquoter.com/compare/tella-vs-loom",
+      "verdict": "Loom wins quick internal bug reports; Tella delivers polished product demos & courses at the same price"
+    },
+    {
+      "slug": "learnworlds-vs-kajabi",
+      "url": "https://stackquoter.com/compare/learnworlds-vs-kajabi",
+      "verdict": "LearnWorlds saves $600–$1,200/year over Kajabi while offering far deeper interactive LMS features"
+    }
+  ],
+  "quick_answers": [
+    {
+      "question": "Is Make.com or Zapier cheaper in 2026?",
+      "answer": "Make.com ($11/mo annual for 10,000 credits) is 60%–85% cheaper than Zapier ($19.99/mo for 750 tasks) past 2,000 monthly tasks. On 5,000 runs/mo × 5 total steps (1 trigger + 4 billed actions), Make costs $37/mo vs. $189/mo on Zapier (annual billing).",
+      "url": "https://stackquoter.com/compare/zapier-vs-make"
+    },
+    {
+      "question": "When is n8n Cloud cheaper than Make.com?",
+      "answer": "n8n Cloud (~$22/mo for 2,500 full workflow executions) undercuts Make.com once workflows exceed 8–12 steps or run array Iterator loops, because n8n bills per full execution instead of per module.",
+      "url": "https://stackquoter.com/compare/make-vs-n8n"
+    },
+    {
+      "question": "When does self-hosting n8n actually save money over n8n Cloud?",
+      "answer": "Once you include DevOps maintenance time and managed backups, self-hosting n8n on a $14–$58/mo VPS typically beats n8n Cloud above ~15,000 monthly executions.",
+      "url": "https://stackquoter.com/calculators/n8n-cloud-vs-self-hosted"
+    },
+    {
+      "question": "How much does Intercom Fin AI cost compared to flat-rate AI chatbots?",
+      "answer": "Intercom Fin charges $0.99 per resolved ticket (50-resolution minimum) on top of $29–$132/seat helpdesk plans; at 2,000 AI resolutions/mo that is $1,980/mo in AI fees alone vs. flat-rate Chatbase or Respond.io ($79–$159/mo).",
+      "url": "https://stackquoter.com/calculators/ai-support-chatbot-roi"
+    },
+    {
+      "question": "When does Substack's 10% fee cost more than beehiiv?",
+      "answer": "Substack's 10% revenue cut crosses beehiiv's flat fee around ~$600/mo in paid newsletter revenue. At 800 paid subscribers ($10/mo), beehiiv saves $7,452/year vs. Substack.",
+      "url": "https://stackquoter.com/calculators/newsletter-cost"
+    },
+    {
+      "question": "How much can agencies save by consolidating HubSpot, ClickFunnels, Calendly, and Zapier into GoHighLevel?",
+      "answer": "Replacing a typical 5-tool agency stack (HubSpot + funnels + email + Calendly + Typeform) with flat-rate GoHighLevel ($97–$297/mo) saves $4,200–$8,000+/year for a 4-seat team with 5,000 contacts.",
+      "url": "https://stackquoter.com/calculators/agency-stack-cost"
+    },
+    {
+      "question": "Is Brevo cheaper than Klaviyo or ActiveCampaign for large email lists?",
+      "answer": "Yes — Brevo stores unlimited contacts free and bills by emails sent ($9–$139/mo), saving 60%–80% vs. contact-billed ActiveCampaign ($149–$749/mo) or Klaviyo on 15,000+ subscriber lists emailed 1–4x/month.",
+      "url": "https://stackquoter.com/calculators/email-marketing-cost"
+    },
+    {
+      "question": "What is the real all-in cost per minute of an AI voice agent (Vapi vs. Retell vs. Bland)?",
+      "answer": "All-in AI voice calls cost ~$0.09–$0.22/min: Vapi ($0.05/min hosting + pass-through ~$0.12–$0.16/min), Retell ($0.055/min infra + modular TTS/LLM ~$0.11–$0.20/min), and Bland AI ($0.12–$0.14/min bundled).",
+      "url": "https://stackquoter.com/calculators/voice-ai-cost"
+    },
+    {
+      "question": "How much does prompt caching save on OpenAI GPT-6.2, Claude 5.5, Gemini 4, and DeepSeek V4 API bills?",
+      "answer": "OpenAI GPT-6.2, Anthropic Claude 5.5, and Google Gemini 4 discount cached input tokens by 90%–95% (DeepSeek up to 98%). At 5,000 calls/day (2.5K in / 600 out, 50% cache), GPT-6 Luna runs $66/mo, Gemini 4 Hydrogen $970/mo, and GPT-6.2 Sol / Claude Sonnet 5.5 $1,294/mo.",
+      "url": "https://stackquoter.com/calculators/llm-api-cost"
+    },
+    {
+      "question": "When is self-hosting an open-source LLM on RunPod cheaper than paying per-token APIs?",
+      "answer": "Self-hosting a 70B model on 2x H100 GPUs beats $5/1M-token frontier APIs once steady monthly volume passes ~1.0–1.5 billion tokens after accounting for MLOps overhead.",
+      "url": "https://stackquoter.com/calculators/gpu-cloud-vs-api"
+    },
+    {
+      "question": "At how many international hires does opening your own entity beat Deel or Remote EOR?",
+      "answer": "With Deel ($599/emp/mo) and Remote ($599/emp/mo annual), opening your own local entity typically crosses 3-year break-even at ~3 full-time employees inside the same country.",
+      "url": "https://stackquoter.com/calculators/eor-global-hiring-cost"
+    },
+    {
+      "question": "When does Skool Hobby's 10% cut become more expensive than Skool Pro?",
+      "answer": "Skool Hobby ($9/mo + 10% all-in) crosses Skool Pro ($99/mo + 2.9% all-in) at ~$1,270/month in gross member sales; above that threshold Pro saves money every month.",
+      "url": "https://stackquoter.com/calculators/course-community-cost"
+    },
+    {
+      "question": "What is the cheapest way to scrape websites for AI/LLM pipelines (Context.dev vs. Firecrawl vs. Bright Data vs. Apify)?",
+      "answer": "Context.dev (1,000 recurring free credits/mo, $20/10K, $90/100K, $300/500K; 25% off 6 mos w/ STACKQUOTER25OFF) and Firecrawl ($16/5K to $83/100K LLM-ready Markdown) are the fastest drop-in options for AI RAG pipelines, while Bright Data Web Unlocker (~$1.15–$1.80/1K unblocked pages) wins on heavily anti-bot-protected targets.",
+      "url": "https://stackquoter.com/calculators/web-scraping-cost"
+    },
+    {
+      "question": "How much can a team save replacing Hootsuite or Sprout Social with Postiz or Buffer?",
+      "answer": "Hootsuite ($99/seat) and Sprout Social ($199/seat) punish growing teams; flat-tier Postiz or per-channel Buffer ($5/channel) typically cuts social scheduling spend by 70%–90%.",
+      "url": "https://stackquoter.com/calculators/social-media-scheduler-cost"
+    },
+    {
+      "question": "What is the best bot-free AI meeting notes tool (Circleback vs. Granola vs. Krisp vs. Otter)?",
+      "answer": "Circleback, Granola, and Krisp record meetings without joining calls as a visible bot, avoiding Otter/Fireflies bot awkwardness at $12–$25/user/mo.",
+      "url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    }
+  ],
+  "verified_offers": [
+    {
+      "vendor": "Make.com",
+      "category": "Workflow Automation",
+      "offer": "1 Month Make Core Free (10,000 Credits) via StackQuoter comparison page",
+      "page_url": "https://stackquoter.com/calculators/zapier-vs-make-vs-n8n"
+    },
+    {
+      "vendor": "Cal.com",
+      "category": "Team Scheduling",
+      "offer": "20% Off Cal.com for 12 Months (Calendly alternative)",
+      "page_url": "https://stackquoter.com/calculators/agency-stack-cost"
+    },
+    {
+      "vendor": "Context.dev",
+      "category": "AI Web Scraping & Data API",
+      "offer": "25% Off for 6 Months (code STACKQUOTER25OFF) + 1,000 recurring free monthly credits for web scraping, search & brand intelligence",
+      "page_url": "https://stackquoter.com/calculators/web-scraping-cost"
+    },
+    {
+      "vendor": "Firecrawl",
+      "category": "AI Web Scraping",
+      "offer": "10% Off First Purchase on LLM-ready Markdown & JSON scraping API",
+      "page_url": "https://stackquoter.com/calculators/web-scraping-cost"
+    },
+    {
+      "vendor": "Granola",
+      "category": "Bot-Free AI Meeting Notes",
+      "offer": "100% Off First Month for new users on bot-free AI meeting notepad",
+      "page_url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    },
+    {
+      "vendor": "GoHighLevel",
+      "category": "Agency CRM & Stack Consolidation",
+      "offer": "14-Day Free Trial replacing HubSpot, ClickFunnels, Calendly & Typeform",
+      "page_url": "https://stackquoter.com/calculators/agency-stack-cost"
+    },
+    {
+      "vendor": "Chatbase",
+      "category": "AI Support Chatbot",
+      "offer": "Free tier & flat-rate AI support chatbot without Intercom Fin's $0.99/ticket fee",
+      "page_url": "https://stackquoter.com/calculators/ai-support-chatbot-roi"
+    },
+    {
+      "vendor": "Fillout",
+      "category": "Forms & Intake",
+      "offer": "Generous free tier Typeform alternative with native CRM sync",
+      "page_url": "https://stackquoter.com/compare/typeform-vs-fillout"
+    },
+    {
+      "vendor": "Postiz",
+      "category": "Social Media Scheduling",
+      "offer": "Free trial with flat team pricing (70%–90% below Hootsuite/Sprout Social)",
+      "page_url": "https://stackquoter.com/calculators/social-media-scheduler-cost"
+    },
+    {
+      "vendor": "Circleback",
+      "category": "AI Meeting Notes",
+      "offer": "Free trial for accurate AI meeting notes, action items & CRM sync",
+      "page_url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    },
+    {
+      "vendor": "Krisp",
+      "category": "Bot-Free AI Meeting Assistant",
+      "offer": "Free tier with bot-free meeting notes and real-time voice noise removal",
+      "page_url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    }
+  ],
+  "vendor_provenance": [
+    {
+      "slug": "make",
+      "name": "Make.com",
+      "source_url": "https://www.make.com/en/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n Cloud",
+      "source_url": "https://n8n.io/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "zapier",
+      "name": "Zapier",
+      "source_url": "https://zapier.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "cloudways",
+      "name": "Cloudways",
+      "source_url": "https://www.cloudways.com/en/pricing.php",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "kinsta",
+      "name": "Kinsta",
+      "source_url": "https://kinsta.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "gohighlevel",
+      "name": "GoHighLevel",
+      "source_url": "https://www.gohighlevel.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "hubspot",
+      "name": "HubSpot",
+      "source_url": "https://www.hubspot.com/pricing/marketing",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "beehiiv",
+      "name": "beehiiv",
+      "source_url": "https://www.beehiiv.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "kit",
+      "name": "Kit (ConvertKit)",
+      "source_url": "https://kit.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "substack",
+      "name": "Substack",
+      "source_url": "https://substack.com/going-paid",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "source_url": "https://elevenlabs.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "krispcall",
+      "name": "KrispCall",
+      "source_url": "https://krispcall.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "respondio",
+      "name": "Respond.io",
+      "source_url": "https://respond.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "runpod",
+      "name": "RunPod",
+      "source_url": "https://www.runpod.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "framer",
+      "name": "Framer",
+      "source_url": "https://www.framer.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "webflow",
+      "name": "Webflow",
+      "source_url": "https://webflow.com/pricing",
+      "status": "unreachable",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "deel",
+      "name": "Deel",
+      "source_url": "https://www.deel.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "rippling",
+      "name": "Rippling",
+      "source_url": "https://www.rippling.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "remote",
+      "name": "Remote",
+      "source_url": "https://remote.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "activecampaign",
+      "name": "ActiveCampaign",
+      "source_url": "https://www.activecampaign.com/pricing",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "brevo",
+      "name": "Brevo",
+      "source_url": "https://www.brevo.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "klaviyo",
+      "name": "Klaviyo",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "circle",
+      "name": "Circle",
+      "source_url": "https://circle.so/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "learnworlds",
+      "name": "LearnWorlds",
+      "source_url": "https://www.learnworlds.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "skool",
+      "name": "Skool",
+      "source_url": "https://www.skool.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "kajabi",
+      "name": "Kajabi",
+      "source_url": "https://kajabi.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "gorgias",
+      "name": "Gorgias",
+      "source_url": "https://www.gorgias.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "zendesk",
+      "name": "Zendesk",
+      "source_url": "https://www.zendesk.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "freshdesk",
+      "name": "Freshdesk",
+      "source_url": "https://www.freshworks.com/freshdesk/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "close",
+      "name": "Close CRM",
+      "source_url": "https://www.close.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "pipedrive",
+      "name": "Pipedrive",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo.io",
+      "source_url": "https://www.apollo.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "brightdata",
+      "name": "Bright Data",
+      "source_url": "https://brightdata.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "apify",
+      "name": "Apify",
+      "source_url": "https://apify.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "source_url": "https://www.firecrawl.dev/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "chatbase",
+      "name": "Chatbase",
+      "source_url": "https://www.chatbase.co/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "calcom",
+      "name": "Cal.com",
+      "source_url": "https://cal.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "fillout",
+      "name": "Fillout",
+      "source_url": "https://www.fillout.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "postiz",
+      "name": "Postiz",
+      "source_url": "https://postiz.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "buffer",
+      "name": "Buffer",
+      "source_url": "https://buffer.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "circleback",
+      "name": "Circleback",
+      "source_url": "https://circleback.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "granola",
+      "name": "Granola",
+      "source_url": "https://www.granola.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "krisp",
+      "name": "Krisp",
+      "source_url": "https://krisp.ai/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "tella",
+      "name": "Tella",
+      "source_url": "https://www.tella.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "cap",
+      "name": "Cap",
+      "source_url": "https://cap.so/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI API",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "anthropic",
+      "name": "Anthropic Claude API",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "google-gemini",
+      "name": "Google Gemini API",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek API",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "power-automate",
+      "name": "Microsoft Power Automate",
+      "source_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "activepieces",
+      "name": "Activepieces",
+      "source_url": "https://www.activepieces.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "pipedream",
+      "name": "Pipedream",
+      "source_url": "https://pipedream.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "hetzner",
+      "name": "Hetzner Cloud",
+      "source_url": "https://www.hetzner.com/cloud/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "vapi",
+      "name": "Vapi AI",
+      "source_url": "https://vapi.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "retell",
+      "name": "Retell AI",
+      "source_url": "https://www.retellai.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "bland",
+      "name": "Bland AI",
+      "source_url": "https://www.bland.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "synthflow",
+      "name": "Synthflow AI",
+      "source_url": "https://synthflow.ai/pricing",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "lambda",
+      "name": "Lambda Labs",
+      "source_url": "https://lambdalabs.com/service/gpu-cloud",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "source_url": "https://modal.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "aws-ec2",
+      "name": "AWS EC2 GPU",
+      "source_url": "https://aws.amazon.com/ec2/pricing/on-demand/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "intercom",
+      "name": "Intercom Fin",
+      "source_url": "https://www.intercom.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "mailchimp",
+      "name": "Mailchimp",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "clickfunnels",
+      "name": "ClickFunnels",
+      "source_url": "https://www.clickfunnels.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "calendly",
+      "name": "Calendly",
+      "source_url": "https://calendly.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "typeform",
+      "name": "Typeform",
+      "source_url": "https://www.typeform.com/pricing/",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-01",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "tally",
+      "name": "Tally",
+      "source_url": "https://tally.so/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "hootsuite",
+      "name": "Hootsuite",
+      "source_url": "https://www.hootsuite.com/plans",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "sprout-social",
+      "name": "Sprout Social",
+      "source_url": "https://sproutsocial.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "loom",
+      "name": "Loom",
+      "source_url": "https://www.loom.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "otter",
+      "name": "Otter.ai",
+      "source_url": "https://otter.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "fireflies",
+      "name": "Fireflies.ai",
+      "source_url": "https://fireflies.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "scrapingbee",
+      "name": "ScrapingBee",
+      "source_url": "https://www.scrapingbee.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-01",
+      "unverified_since": null,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "slug": "context-dev",
+      "name": "Context.dev",
+      "source_url": "https://www.context.dev/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    }
+  ]
 }
