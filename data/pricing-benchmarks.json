@@ -10,10 +10,10 @@
   "pricing_markdown": "https://stackquoter.com/pricing.md",
   "last_verified": "2026-12-02",
   "provenance_summary": {
-    "totalMonitored": 152,
-    "verifiedCount": 133,
+    "totalMonitored": 153,
+    "verifiedCount": 134,
     "unverifiedCount": 19,
-    "lastSnapshotDate": "2026-12-07"
+    "lastSnapshotDate": "2026-12-10"
   },
   "currency": "USD",
   "solutions": [
@@ -1576,6 +1576,26 @@
       "slug": "skool-vs-kajabi",
       "url": "https://stackquoter.com/compare/skool-vs-kajabi",
       "verdict": "Skool wins community engagement & lower total cost for membership creators; Kajabi wins when you need websites, email & funnels bundled"
+    },
+    {
+      "slug": "systeme-vs-clickfunnels",
+      "url": "https://stackquoter.com/compare/systeme-vs-clickfunnels",
+      "verdict": "Systeme.io saves solo creators and small businesses $960–$2,400/yr with built-in email, courses & a permanent free plan"
+    },
+    {
+      "slug": "tally-vs-typeform",
+      "url": "https://stackquoter.com/compare/tally-vs-typeform",
+      "verdict": "Tally beats Typeform by €300–€768/yr for startups and creators; Typeform only pays off if you need its brand polish & enterprise integrations"
+    },
+    {
+      "slug": "systeme-vs-kajabi",
+      "url": "https://stackquoter.com/compare/systeme-vs-kajabi",
+      "verdict": "Systeme.io saves $648–$1,224/yr over Kajabi with a permanent free tier and an Unlimited cap at $97/mo"
+    },
+    {
+      "slug": "gohighlevel-vs-kajabi",
+      "url": "https://stackquoter.com/compare/gohighlevel-vs-kajabi",
+      "verdict": "GoHighLevel wins for coaches & agencies needing CRM pipelines, SMS, booking & unlimited products; Kajabi wins turnkey solo course design"
     }
   ],
   "quick_answers": [
@@ -3166,6 +3186,15 @@
       "verified_on": "2026-12-07",
       "unverified_since": null,
       "checked_at": "2026-12-07"
+    },
+    {
+      "slug": "systeme",
+      "name": "Systeme.io",
+      "source_url": "https://systeme.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-10",
+      "unverified_since": null,
+      "checked_at": "2026-12-10"
     }
   ]
 }
