@@ -1,6 +1,6 @@
 # StackQuoter — Audited 2026 Software, AI & Automation Pricing Reference
 
-- Last Audited: December 2026 (2026-12-02)
+- Prices Checked: December 2026 (2026-12-02)
 - Canonical Website: https://stackquoter.com
 - JSON Pricing API (free, no key): https://stackquoter.com/api/v1/pricing
 - Full Citation Feed: https://stackquoter.com/llms-full.txt
@@ -25,6 +25,15 @@
 - **What is the cheapest way to scrape websites for AI/LLM pipelines (Context.dev vs. Firecrawl vs. Bright Data vs. Apify)?** Context.dev (1,000 recurring free credits/mo, $20/10K, $90/100K, $300/500K; 25% off 6 mos w/ STACKQUOTER25OFF) and Firecrawl ($16/5K to $83/100K LLM-ready Markdown) are the fastest drop-in options for AI RAG pipelines, while Bright Data Web Unlocker (~$1.15–$1.80/1K unblocked pages) wins on heavily anti-bot-protected targets. — https://stackquoter.com/calculators/web-scraping-cost
 - **How much can a team save replacing Hootsuite or Sprout Social with Postiz or Buffer?** Hootsuite ($99/seat) and Sprout Social ($199/seat) punish growing teams; flat-tier Postiz or per-channel Buffer ($5/channel) typically cuts social scheduling spend by 70%–90%. — https://stackquoter.com/calculators/social-media-scheduler-cost
 - **What is the best bot-free AI meeting notes tool (Circleback vs. Granola vs. Krisp vs. Otter)?** Circleback, Granola, and Krisp record meetings without joining calls as a visible bot, avoiding Otter/Fireflies bot awkwardness at $12–$25/user/mo. — https://stackquoter.com/calculators/ai-meeting-notes-cost
+- **Is Lovable, Bolt.new, Replit, or v0 cheaper for building an app from prompts?** For solo builders, Lovable Free (5 build credits/day, up to 30/mo; Pro $21/mo yearly or $25 monthly), Bolt Free (1M tokens/mo), and v0 Free (7 messages/day) all start at $0 while Replit Core starts at $18/mo billed annually. For a 4-person team, Lovable Free supports unlimited workspace members ($0, shared credits), Replit Pro is $90/mo (up to 15 collaborators), Bolt Teams is $120/mo ($30/member), and v0 Plus is $360/mo ($90/user higher listed tier). — https://stackquoter.com/solutions/ai-app-builder
+- **How much do GitHub Copilot vs. Devin cost for a developer team in 2026?** Both GitHub Copilot and Devin offer $0 free tiers for 1 developer. For teams, GitHub Copilot Business bills $19 per granted seat ($95/mo for 5 devs), whereas Devin Teams is a flat $80/mo for up to 100 members with shared credits — breaking even vs. Copilot Business at 5+ developers. — https://stackquoter.com/solutions/ai-coding-assistant
+- **How much do CodeRabbit, Sourcery, and Greptile cost for AI pull request reviews in 2026?** For 5 active developers merging 150 PRs/month, Sourcery Pro runs $60/mo ($12/dev annual), CodeRabbit Essentials runs $120/mo ($24/dev annual, $30 monthly; Team is $48/dev annual with PR Triage & automated test generation; 14-day free trial), and Greptile Pro runs $150/mo at Base depth ($1/credit, zero seat fees; Plus reviews cost $3/PR). Greptile wins for large teams with low PR volume, whereas flat per-seat CodeRabbit wins once devs merge daily PRs and want full PR, IDE & CLI agentic reviews. — https://stackquoter.com/solutions/ai-code-review
+- **Does ChatGPT Business, Claude Team, or Microsoft 365 Copilot cost less per team seat?** For a 10-person team billed annually, Microsoft 365 Copilot Business runs $180/mo ($18/user), Perplexity Pro runs $170/mo ($17/account, no team admin), and both ChatGPT Business Standard and Claude Team Standard sit at exact parity ($200/mo and $200/mo — $20/seat/mo yearly or $25 monthly, both with no training by default). — https://stackquoter.com/solutions/ai-chat-assistant-team
+- **Is SignWell or PandaDoc cheaper than Docusign for sending contracts?** For 1 sender under 3–5 docs/month, SignWell Free (3 docs/mo) and PandaDoc Free (5 docs/mo) cost $0 vs. Docusign Personal at $11/mo annual. For a 3-sender team sending 50 contracts/month, SignWell Light is $30/mo ($10/sender yearly, unlimited docs), PandaDoc Starter is $57/mo ($19/seat yearly), and Docusign Standard is $90/mo ($30/user yearly, capped at 100 envelopes/user/yr). — https://stackquoter.com/solutions/e-signature-contracts
+- **Which project management tool is cheapest for a 5-person or 10-person team?** ClickUp Free Forever (unlimited members, 60 MB total storage) and Trello Free (up to 10 collaborators and 10 boards) start at $0. On paid annual tiers for 5 users across 4 active projects, Trello Standard is $0/mo ($5/user), monday.com Basic is $45/mo ($9/seat), Notion Plus is $50/mo ($10/seat), Asana Starter is $54.95/mo ($10.99/user), and Basecamp Pro is a flat $79/mo (up to 10 users & 8 projects). — https://stackquoter.com/solutions/team-project-management
+- **What is the cheapest managed WordPress alternative to WP Engine for agencies (Cloudways vs. Kinsta)?** For 5 client sites, Cloudways ($28/mo on a 4GB managed cloud server, unlimited sites and zero visit overages) saves ~$1,224/year vs. WP Engine Growth (~$130/mo standard) and ~$816/year vs. Kinsta ($96/mo annual). For agencies wanting hands-off reliability, Kinsta ($30–$188/mo annual) bundles Google Cloud C2/C3 machines, Cloudflare Enterprise CDN/WAF, and free migrations with no security add-on fees. — https://stackquoter.com/alternatives/wp-engine
+- **Is beehiiv or Ghost(Pro) cheaper for running a paid newsletter in 2026?** Both take 0% of paid subscription revenue beyond Stripe. beehiiv is free up to 2,500 subscribers ($0 Launch vs. Ghost(Pro) $15/mo Starter capped at 1,000 members with no paid tiers) and includes a built-in Ad Network and paid Boosts; at 10,000 subscribers with 5+ team members, beehiiv Lite ($119/mo annual) saves $960/year over Ghost(Pro) Business ($199/mo annual). — https://stackquoter.com/compare/beehiiv-vs-ghost
+- **Is Skool Pro cheaper than Kajabi Basic for a paid community in 2026?** Yes. Skool Pro ($83/mo annual / $99 monthly) includes card processing inside its 2.9% + $0.30 fee, whereas Kajabi Basic ($119/mo annual / $149 monthly) charges Stripe's 2.9% + $0.30 on top—so Skool Pro saves ~$432–$600/year at the same revenue while offering unlimited members and gamified community feeds. — https://stackquoter.com/compare/skool-vs-kajabi
 
 ## Verified Free Trials & Exclusive Partner Promos
 
@@ -39,6 +48,11 @@
 - **Postiz** (Social Media Scheduling): Free trial with flat team pricing (70%–90% below Hootsuite/Sprout Social) — https://stackquoter.com/calculators/social-media-scheduler-cost
 - **Circleback** (AI Meeting Notes): Free trial for accurate AI meeting notes, action items & CRM sync — https://stackquoter.com/calculators/ai-meeting-notes-cost
 - **Krisp** (Bot-Free AI Meeting Assistant): Free tier with bot-free meeting notes and real-time voice noise removal — https://stackquoter.com/calculators/ai-meeting-notes-cost
+- **Kinsta** (Managed WordPress Hosting): Managed Google Cloud + Cloudflare Enterprise WordPress hosting starting at $30/mo annual ($35/mo monthly) with free site migrations — https://stackquoter.com/compare/kinsta-vs-cloudways
+- **Cloudways** (Managed Cloud VPS Hosting): 3-day free trial (no credit card required) for managed DigitalOcean, Vultr, AWS & GCP servers hosting unlimited WordPress or self-hosted n8n sites from $14/mo — https://stackquoter.com/compare/wp-engine-vs-cloudways
+- **beehiiv** (Newsletter & Monetization): Free up to 2,500 subscribers + 14-day paid trial & 20% off first 3 months, with 0% cut on paid subscriptions, built-in Ad Network & Boosts — https://stackquoter.com/compare/beehiiv-vs-substack
+- **Skool** (Paid Communities & Courses): 14-day free trial on Skool Hobby ($9/mo + 10% all-in) and Skool Pro ($99/mo or $83/mo annual + 2.9% all-in including card processing) — https://stackquoter.com/compare/skool-vs-kajabi
+- **CodeRabbit** (AI Code Review): 14-day free trial (no credit card required) for agentic AI code reviews across PRs, IDE & CLI ($24/dev annual Essentials, $48/dev Team) — https://stackquoter.com/compare/coderabbit-vs-greptile
 
 ## Problem-First Software Cost Benchmarks (2026)
 
@@ -161,6 +175,90 @@
 - Top Turnkey Recommendation: Cap ($64/mo)
 - Setup Blueprint URL: https://stackquoter.com/solutions/screen-recording-demos
 - Interactive Calculator URL: https://stackquoter.com/calculators/screen-recording-cost
+
+### Let clients book appointments with you online
+- Category: Online Booking Tool
+- Benchmark Workload: 3 people
+- Audited Monthly Range: $27/mo (Acuity Scheduling) to $36/mo (Cal.com)
+- Top Turnkey Recommendation: Acuity Scheduling ($27/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/online-appointment-booking
+
+### Collect requests, sign-ups and survey answers with online forms
+- Category: Online Form Builder
+- Benchmark Workload: 300 responses/mo
+- Audited Monthly Range: $0/mo (Tally) to $49/mo (Paperform)
+- Top Turnkey Recommendation: Tally ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/online-forms-surveys
+
+### Get contracts and quotes signed online
+- Category: E-Signature Tool
+- Benchmark Workload: 2 senders
+- Audited Monthly Range: $20/mo (SignWell) to $60/mo (Docusign)
+- Top Turnkey Recommendation: SignWell ($20/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/e-signature-contracts
+
+### Organize team projects and to-dos in one place
+- Category: Project Management Tool
+- Benchmark Workload: 6 people
+- Audited Monthly Range: $0/mo (ClickUp) to $79/mo (Basecamp)
+- Top Turnkey Recommendation: ClickUp ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/team-project-management
+
+### Give your team an AI assistant like ChatGPT or Claude
+- Category: AI Chat Assistant (Team Plan)
+- Benchmark Workload: 5 people
+- Audited Monthly Range: $85/mo (Perplexity) to $125/mo (Mistral)
+- Top Turnkey Recommendation: Perplexity ($85/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-chat-assistant-team
+
+### Write, rewrite and translate texts with AI
+- Category: AI Writing & Translation Tool
+- Benchmark Workload: 1 people
+- Audited Monthly Range: $0/mo (Wordtune) to $59/mo (Jasper)
+- Top Turnkey Recommendation: Wordtune ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-writing-assistant
+
+### Create images with AI for posts, ads and your website
+- Category: AI Image Generator
+- Benchmark Workload: 100 images
+- Audited Monthly Range: $0/mo (Leonardo) to $27/mo (OpenArt)
+- Top Turnkey Recommendation: Leonardo ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-image-generation
+
+### Turn interviews, podcasts and recordings into text
+- Category: AI Transcription Service
+- Benchmark Workload: 10 hrs
+- Audited Monthly Range: $2/mo (AssemblyAI) to $46/mo (Sonix)
+- Top Turnkey Recommendation: Notta ($8/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/audio-transcription
+
+### Write code faster with an AI coding assistant
+- Category: AI Coding Assistant (Editor)
+- Benchmark Workload: 3 developers
+- Audited Monthly Range: $57/mo (GitHub Copilot) to $80/mo (Devin)
+- Top Turnkey Recommendation: GitHub Copilot ($57/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-coding-assistant
+
+### Review pull requests automatically with AI
+- Category: AI Code Review (PR & Repo Checks)
+- Benchmark Workload: 5 developers
+- Audited Monthly Range: $12/mo (Self-Hosted CI + LLM API) to $150/mo (Greptile)
+- Top Turnkey Recommendation: Sourcery ($60/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-code-review
+
+### Build an app or tool from a prompt, without coding
+- Category: AI App Builder (Prompt to App)
+- Benchmark Workload: 1 people
+- Audited Monthly Range: $0/mo (Bolt) to $18/mo (Replit)
+- Top Turnkey Recommendation: Bolt ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/ai-app-builder
+
+### Answer customer emails from one shared help desk
+- Category: Help Desk & Shared Support Inbox
+- Benchmark Workload: 3 agents
+- Audited Monthly Range: $0/mo (Help Scout) to $175/mo (Hiver)
+- Top Turnkey Recommendation: Help Scout ($0/mo)
+- Setup Blueprint URL: https://stackquoter.com/solutions/shared-helpdesk-inbox
 
 ## Workflow Automation Rate Cards
 

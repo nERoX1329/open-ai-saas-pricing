@@ -10,10 +10,10 @@
   "pricing_markdown": "https://stackquoter.com/pricing.md",
   "last_verified": "2026-12-02",
   "provenance_summary": {
-    "totalMonitored": 73,
-    "verifiedCount": 65,
-    "unverifiedCount": 8,
-    "lastSnapshotDate": "2026-12-03"
+    "totalMonitored": 152,
+    "verifiedCount": 133,
+    "unverifiedCount": 19,
+    "lastSnapshotDate": "2026-12-07"
   },
   "currency": "USD",
   "solutions": [
@@ -196,6 +196,150 @@
         "Keep creator seats limited to people who actively record — viewers never need paid seats."
       ],
       "watch_out": "Loom's free plan caps videos at 5 minutes and 25 total clips, pushing teams onto $20/creator/month Business + AI tiers."
+    },
+    {
+      "slug": "online-appointment-booking",
+      "title": "How to Let clients book appointments with you online",
+      "category": "Online Booking Tool",
+      "url": "https://stackquoter.com/solutions/online-appointment-booking",
+      "steps": [
+        "Connect the calendar you already use so bookings and your own appointments never overlap.",
+        "Create one booking type per kind of appointment, with its length and the hours you are available.",
+        "Put the booking link on your website, in your email signature and in replies to new requests."
+      ],
+      "watch_out": "Free plans are limited in different places: Calendly Free allows one event type and one calendar connection. Check what a free plan includes before you put the link on your website."
+    },
+    {
+      "slug": "online-forms-surveys",
+      "title": "How to Collect requests, sign-ups and survey answers with online forms",
+      "category": "Online Form Builder",
+      "url": "https://stackquoter.com/solutions/online-forms-surveys",
+      "steps": [
+        "Write down the questions you really need and start from a template close to your use case.",
+        "Turn on email notifications or send answers to a spreadsheet so nothing gets lost.",
+        "Share the link or embed the form on your website, then test it once with your own answers."
+      ],
+      "watch_out": "Typeform's free plan counts responses across all your forms together: 10 a month in total. Check the response limit of a free plan before you share a form widely."
+    },
+    {
+      "slug": "e-signature-contracts",
+      "title": "How to Get contracts and quotes signed online",
+      "category": "E-Signature Tool",
+      "url": "https://stackquoter.com/solutions/e-signature-contracts",
+      "steps": [
+        "Upload your contract or quote as a PDF and place signature and date fields where the client signs.",
+        "Send it by email and follow the status until every signer is done.",
+        "Save documents you reuse as templates so the next contract only needs names and numbers."
+      ],
+      "watch_out": "Docusign's Personal plan sends 5 envelopes a month and Standard 100 envelopes per user per year, so count your monthly contracts before you pick a plan."
+    },
+    {
+      "slug": "team-project-management",
+      "title": "How to Organize team projects and to-dos in one place",
+      "category": "Project Management Tool",
+      "url": "https://stackquoter.com/solutions/team-project-management",
+      "steps": [
+        "Create one project per client or job and break it into tasks with an owner and a due date.",
+        "Invite the team and agree on a few statuses everyone uses, like To do, Doing and Done.",
+        "Review the board once a week and archive finished projects so the board stays readable."
+      ],
+      "watch_out": "Trello's free plan allows up to 10 collaborators and 10 boards per Workspace; past that you pay for every user on Standard."
+    },
+    {
+      "slug": "ai-chat-assistant-team",
+      "title": "How to Give your team an AI assistant like ChatGPT or Claude",
+      "category": "AI Chat Assistant (Team Plan)",
+      "url": "https://stackquoter.com/solutions/ai-chat-assistant-team",
+      "steps": [
+        "Try the free plans first and pick the assistant your team likes working with.",
+        "Buy one seat per person on a team plan, so work chats live in a company account.",
+        "Agree on simple rules: what may be pasted in, and who checks an AI answer before it goes out."
+      ],
+      "watch_out": "Team plans have seat limits. Claude's Team plan is for teams of 2 to 150 people, so check the minimum and maximum before you buy for a very small or fast-growing team."
+    },
+    {
+      "slug": "ai-writing-assistant",
+      "title": "How to Write, rewrite and translate texts with AI",
+      "category": "AI Writing & Translation Tool",
+      "url": "https://stackquoter.com/solutions/ai-writing-assistant",
+      "steps": [
+        "Start with a free plan and use it on real texts for a week.",
+        "Note what you actually use: grammar checks, rewrites, translation or full drafts.",
+        "Upgrade only the people who hit the free limits, not the whole team."
+      ],
+      "watch_out": "Free plans have usage limits. Grammarly's free plan includes 100 AI prompts a month, so check the limit before a whole team relies on it."
+    },
+    {
+      "slug": "ai-image-generation",
+      "title": "How to Create images with AI for posts, ads and your website",
+      "category": "AI Image Generator",
+      "url": "https://stackquoter.com/solutions/ai-image-generation",
+      "steps": [
+        "Write down how many images you need a month and where they will be used.",
+        "Pick a plan that includes a commercial license, then test it with your own prompts.",
+        "Save the prompts that work as templates, so the style stays consistent."
+      ],
+      "watch_out": "Free plans often come without commercial rights. Recraft states that free-plan images are owned by Recraft, publicly visible and not licensed for commercial use."
+    },
+    {
+      "slug": "audio-transcription",
+      "title": "How to Turn interviews, podcasts and recordings into text",
+      "category": "AI Transcription Service",
+      "url": "https://stackquoter.com/solutions/audio-transcription",
+      "steps": [
+        "Add up the hours of audio or video you transcribe in a typical month.",
+        "Test one real recording on a free plan or a pay-as-you-go option and check names and technical terms.",
+        "Pick the plan that covers your monthly hours."
+      ],
+      "watch_out": "Free plans can cap the length of each recording. Notta's free plan includes 120 minutes a month, but transcribes at most 3 minutes per conversation."
+    },
+    {
+      "slug": "ai-coding-assistant",
+      "title": "How to Write code faster with an AI coding assistant",
+      "category": "AI Coding Assistant (Editor)",
+      "url": "https://stackquoter.com/solutions/ai-coding-assistant",
+      "steps": [
+        "Install the assistant in the editor your developers already use.",
+        "Try it on a real task for a week and compare the free limits with your usage.",
+        "Before the team uses it on private code, read how each plan handles your code and interaction data."
+      ],
+      "watch_out": "Individual plans can share your data differently. GitHub says that for Individual subscribers only, it may use Copilot interaction data. Check the plan terms before you use it on client code."
+    },
+    {
+      "slug": "ai-code-review",
+      "title": "How to Review pull requests automatically with AI",
+      "category": "AI Code Review (PR & Repo Checks)",
+      "url": "https://stackquoter.com/solutions/ai-code-review",
+      "steps": [
+        "Connect your GitHub, GitLab, Bitbucket, or Azure DevOps organization and pick 1–2 pilot repos.",
+        "Compare flat per-developer pricing ($12–$24/dev/mo) against per-PR credits ($1/PR on Greptile) for your actual PR volume.",
+        "Tune review rules and pre-merge checks after one sprint so comments catch real bugs without alert fatigue."
+      ],
+      "watch_out": "Per-PR credit pricing (Greptile at $1/credit for Base, $3/PR for Plus) looks cheap for quiet teams but overtakes flat per-seat tools like CodeRabbit ($24/dev/mo annual) once developers merge daily PRs."
+    },
+    {
+      "slug": "ai-app-builder",
+      "title": "How to Build an app or tool from a prompt, without coding",
+      "category": "AI App Builder (Prompt to App)",
+      "url": "https://stackquoter.com/solutions/ai-app-builder",
+      "steps": [
+        "Describe the smallest version of your app in a few sentences and try it on a free plan.",
+        "Watch how many credits each change uses before you pick a paid plan.",
+        "Connect a database and your own domain only once the app does what you need."
+      ],
+      "watch_out": "Free plans are limited by credits. Lovable's free plan includes a daily grant of 5 build credits, up to 30 a month."
+    },
+    {
+      "slug": "shared-helpdesk-inbox",
+      "title": "How to Answer customer emails from one shared help desk",
+      "category": "Help Desk & Shared Support Inbox",
+      "url": "https://stackquoter.com/solutions/shared-helpdesk-inbox",
+      "steps": [
+        "Forward your support address (for example support@) into the help desk.",
+        "Create saved replies for the questions you answer every week.",
+        "Assign every new ticket to one person and review open tickets once a day."
+      ],
+      "watch_out": "Entry plans cap the team size. Front's Starter plan is priced per seat for up to 10 seats, so a growing team has to move to a higher plan."
     }
   ],
   "calculators": [
@@ -911,6 +1055,295 @@
           "bestFor": "Enterprise Atlassian/Jira orgs already bundled with Loom"
         }
       ]
+    },
+    "ai_coding_assistants": {
+      "solution_url": "https://stackquoter.com/solutions/ai-coding-assistant",
+      "benchmark_5_devs": [
+        {
+          "id": "devin",
+          "name": "Devin",
+          "planName": "Teams",
+          "monthlyCost": 80,
+          "limitNote": "Flat price for up to 100 members; no per-member allowance, shared on-demand credits",
+          "priceDetail": "Teams · flat $80/month for up to 100 members, billing period not stated",
+          "tier": "flat"
+        },
+        {
+          "id": "github-copilot",
+          "name": "GitHub Copilot",
+          "planName": "Business (5 seats)",
+          "monthlyCost": 95,
+          "limitNote": "Docs: 'Total per user per month: 1,900' for a shared credit pool; usage beyond the pool $0.01 per AI credit",
+          "priceDetail": "Business · $19 per seat/month, billing period not stated",
+          "tier": "paid"
+        }
+      ]
+    },
+    "ai_code_review": {
+      "solution_url": "https://stackquoter.com/solutions/ai-code-review",
+      "benchmark_5_devs_150_prs": [
+        {
+          "id": "coderabbit",
+          "name": "CodeRabbit",
+          "planName": "Essentials (5 devs)",
+          "monthlyCost": 120,
+          "priceDetail": "$24/dev/mo Essentials annual ($30 monthly) · Team $48/dev · 14-day free trial",
+          "tier": "seat"
+        },
+        {
+          "id": "sourcery",
+          "name": "Sourcery",
+          "planName": "Pro (5 devs)",
+          "monthlyCost": 60,
+          "priceDetail": "$12/dev/mo annual ($15 monthly) · private GitHub & GitLab repos",
+          "tier": "seat"
+        },
+        {
+          "id": "greptile",
+          "name": "Greptile",
+          "planName": "Pro (150 Base PRs/mo)",
+          "monthlyCost": 150,
+          "priceDetail": "$1/credit · no seat fees · Base 1 cr/PR (Plus = $450/mo)",
+          "tier": "usage"
+        },
+        {
+          "id": "github-copilot-review",
+          "name": "GitHub Copilot",
+          "planName": "Business (5 seats)",
+          "monthlyCost": 95,
+          "priceDetail": "$19/seat/mo Business · requires GitHub (shared credit pool)",
+          "tier": "seat"
+        },
+        {
+          "id": "self-hosted-pr-review",
+          "name": "Self-Hosted CI + LLM API",
+          "planName": "DIY Action (150 PRs/mo)",
+          "monthlyCost": 12,
+          "priceDetail": "~$0.08/PR direct API tokens · zero seat fees",
+          "tier": "diy"
+        }
+      ]
+    },
+    "ai_app_builders": {
+      "solution_url": "https://stackquoter.com/solutions/ai-app-builder",
+      "benchmark_4_builders": [
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "planName": "Free",
+          "monthlyCost": 0,
+          "limitNote": "5 build credits per day (up to 30 a month), plus 20 Cloud credits per month",
+          "priceDetail": "Free plan · 5 credits/day, up to 30 a month",
+          "tier": "free"
+        },
+        {
+          "id": "replit",
+          "name": "Replit",
+          "planName": "Pro",
+          "monthlyCost": 90,
+          "limitNote": "Up to 15 collaborators, $100 towards most powerful models",
+          "priceDetail": "Pro · $90/month billed annually, 'Up to 15 collaborators'",
+          "tier": "flat"
+        },
+        {
+          "id": "bolt",
+          "name": "Bolt",
+          "planName": "Teams (4 members)",
+          "monthlyCost": 120,
+          "limitNote": "10M tokens per month with rollover, no daily limit",
+          "priceDetail": "Teams · $30 per member/month, billing period not stated",
+          "tier": "paid"
+        },
+        {
+          "id": "v0",
+          "name": "v0",
+          "planName": "Plus (4 users)",
+          "monthlyCost": 360,
+          "limitNote": "$30 of included monthly credits per user, $2 of free daily credits on login per user",
+          "priceDetail": "Plus · $30 or $90 per user/month; the page does not say which is monthly or yearly billing",
+          "tier": "paid"
+        }
+      ]
+    },
+    "ai_chat_assistants": {
+      "solution_url": "https://stackquoter.com/solutions/ai-chat-assistant-team",
+      "benchmark_10_seats": [
+        {
+          "id": "perplexity",
+          "name": "Perplexity",
+          "planName": "Pro (10 separate accounts)",
+          "monthlyCost": 170,
+          "limitNote": "No team plan on the page; $17 per account/month when billed annually",
+          "perSeat": true
+        },
+        {
+          "id": "microsoft-copilot",
+          "name": "Microsoft 365 Copilot",
+          "planName": "Copilot Business (10 users)",
+          "monthlyCost": 180,
+          "limitNote": "From $18.00 per user/month, paid yearly; the page said 'This product is not available in your market.'",
+          "perSeat": true
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT Business",
+          "planName": "Business Standard (10 seats)",
+          "monthlyCost": 200,
+          "limitNote": "$20 per user/month billed yearly ($25 monthly)",
+          "perSeat": true
+        },
+        {
+          "id": "claude",
+          "name": "Claude",
+          "planName": "Team Standard (10 seats)",
+          "monthlyCost": 200,
+          "limitNote": "$20 per seat/month billed yearly ($25 monthly), for teams of 2 to 150",
+          "perSeat": true
+        },
+        {
+          "id": "mistral",
+          "name": "Mistral",
+          "planName": "Team (10 users)",
+          "monthlyCost": 249.9,
+          "limitNote": "$24.99 per user/month, billing period not stated",
+          "perSeat": true
+        }
+      ]
+    },
+    "esignature": {
+      "solution_url": "https://stackquoter.com/solutions/e-signature-contracts",
+      "benchmark_3_senders_50_docs": [
+        {
+          "id": "signwell",
+          "name": "SignWell",
+          "planName": "Light (3 senders)",
+          "monthlyCost": 30,
+          "limitNote": "Unlimited documents; $10/month billed yearly plus $10 per extra sender",
+          "overLimit": false
+        },
+        {
+          "id": "pandadoc",
+          "name": "PandaDoc",
+          "planName": "Starter (3 seats)",
+          "monthlyCost": 57,
+          "limitNote": "$19 per seat/month billed annually ($35 monthly)",
+          "overLimit": false
+        },
+        {
+          "id": "docusign",
+          "name": "Docusign",
+          "planName": "Standard (3 users)",
+          "monthlyCost": 90,
+          "limitNote": "100 envelopes per user per year, annual commitment",
+          "overLimit": true
+        }
+      ]
+    },
+    "project_management": {
+      "solution_url": "https://stackquoter.com/solutions/team-project-management",
+      "benchmark_5_users_4_projects": [
+        {
+          "id": "clickup",
+          "name": "ClickUp",
+          "planName": "Free Forever",
+          "monthlyCost": 0,
+          "limitNote": "Unlimited members, 60 MB storage in total"
+        },
+        {
+          "id": "trello",
+          "name": "Trello",
+          "planName": "Free",
+          "monthlyCost": 0,
+          "limitNote": "Up to 10 collaborators and 10 boards"
+        },
+        {
+          "id": "asana",
+          "name": "Asana",
+          "planName": "Starter (5 users)",
+          "monthlyCost": 54.95,
+          "limitNote": "$10.99 per user/month billed annually ($13.49 monthly)"
+        },
+        {
+          "id": "monday",
+          "name": "monday.com",
+          "planName": "Basic (5 seats)",
+          "monthlyCost": 45,
+          "limitNote": "$9 per seat/month billed annually; seats come in team-size steps"
+        },
+        {
+          "id": "notion",
+          "name": "Notion",
+          "planName": "Plus (5 seats)",
+          "monthlyCost": 50,
+          "limitNote": "$10 per seat/month billed yearly ($12 monthly)"
+        },
+        {
+          "id": "basecamp",
+          "name": "Basecamp",
+          "planName": "Pro",
+          "monthlyCost": 79,
+          "limitNote": "Up to 10 users and 8 projects, flat price"
+        }
+      ]
+    },
+    "scheduling": {
+      "solution_url": "https://stackquoter.com/solutions/online-appointment-booking",
+      "benchmark_5_hosts": [
+        {
+          "id": "calcom",
+          "name": "Cal.com",
+          "planName": "Teams (5 users)",
+          "monthlyCost": 60,
+          "limitNote": "$12 per user/month, yearly price"
+        },
+        {
+          "id": "calendly",
+          "name": "Calendly",
+          "planName": "Standard (5 seats)",
+          "monthlyCost": 50,
+          "limitNote": "$10 per seat/month billed yearly ($12 monthly)"
+        },
+        {
+          "id": "savvycal",
+          "name": "SavvyCal",
+          "planName": "Basic (5 users)",
+          "monthlyCost": 50,
+          "limitNote": "$10 per user/month billed annually ($12 monthly)"
+        },
+        {
+          "id": "acuity",
+          "name": "Acuity Scheduling",
+          "planName": "Standard (5 calendars)",
+          "monthlyCost": 27,
+          "limitNote": "Flat price per account by number of calendars, yearly billing"
+        }
+      ]
+    },
+    "forms": {
+      "solution_url": "https://stackquoter.com/solutions/online-forms-surveys",
+      "benchmark_2000_responses": [
+        {
+          "id": "tally",
+          "name": "Tally",
+          "planName": "Free",
+          "monthlyCost": 0,
+          "limitNote": "Unlimited forms and submissions within fair use"
+        },
+        {
+          "id": "fillout",
+          "name": "Fillout",
+          "planName": "Starter",
+          "monthlyCost": 15,
+          "limitNote": "Up to 2,000 responses/month, $15/month billed yearly"
+        },
+        {
+          "id": "paperform",
+          "name": "Paperform",
+          "planName": "Pro",
+          "monthlyCost": 49,
+          "limitNote": "$49/month billed annually ($59 month-to-month)"
+        }
+      ]
     }
   },
   "comparisons": [
@@ -1032,17 +1465,17 @@
     {
       "slug": "calcom-vs-calendly",
       "url": "https://stackquoter.com/compare/calcom-vs-calendly",
-      "verdict": "Cal.com gives solo founders unlimited event types for $0 and beats Calendly on API/embeds"
+      "verdict": "Cal.com's free plan has unlimited links and calendars; Calendly's free plan has one event type and one calendar"
     },
     {
       "slug": "fillout-vs-typeform",
       "url": "https://stackquoter.com/compare/fillout-vs-typeform",
-      "verdict": "Fillout cuts Typeform bills by 60%–100% with 10x more responses per dollar"
+      "verdict": "Fillout's free plan includes 1,000 responses a month; Typeform's includes 10"
     },
     {
       "slug": "fillout-vs-tally",
       "url": "https://stackquoter.com/compare/fillout-vs-tally",
-      "verdict": "Tally wins ultra-simple unlimited free forms; Fillout wins CRM sync, payments & lower Pro entry"
+      "verdict": "Pick Fillout for HubSpot-connected lead forms; pick Tally for unlimited free submissions and cheaper branding removal"
     },
     {
       "slug": "postiz-vs-buffer",
@@ -1107,7 +1540,42 @@
     {
       "slug": "learnworlds-vs-kajabi",
       "url": "https://stackquoter.com/compare/learnworlds-vs-kajabi",
-      "verdict": "LearnWorlds saves $600–$1,200/year over Kajabi while offering far deeper interactive LMS features"
+      "verdict": "LearnWorlds saves $480–$1,200/year over Kajabi while offering far deeper interactive LMS features"
+    },
+    {
+      "slug": "kinsta-vs-cloudways",
+      "url": "https://stackquoter.com/compare/kinsta-vs-cloudways",
+      "verdict": "Cloudways wins raw multi-site cost per dollar; Kinsta wins hands-off reliability, Cloudflare Enterprise & agency support"
+    },
+    {
+      "slug": "coderabbit-vs-greptile",
+      "url": "https://stackquoter.com/compare/coderabbit-vs-greptile",
+      "verdict": "CodeRabbit wins predictable cost & workflow depth for active teams; Greptile wins low-PR teams with many occasional contributors"
+    },
+    {
+      "slug": "wp-engine-vs-kinsta",
+      "url": "https://stackquoter.com/compare/wp-engine-vs-kinsta",
+      "verdict": "Kinsta wins predictable renewal pricing, Google Cloud C2/C3 speed & built-in Cloudflare Enterprise without add-on upsells"
+    },
+    {
+      "slug": "wp-engine-vs-cloudways",
+      "url": "https://stackquoter.com/compare/wp-engine-vs-cloudways",
+      "verdict": "Cloudways cuts multi-site WordPress agency hosting bills by 60%–80% with zero per-visit overage fees"
+    },
+    {
+      "slug": "beehiiv-vs-ghost",
+      "url": "https://stackquoter.com/compare/beehiiv-vs-ghost",
+      "verdict": "beehiiv wins newsletter monetization (Ad Network, Boosts & $0 up to 2.5K); Ghost wins custom-themed publications & open-source self-hosting"
+    },
+    {
+      "slug": "beehiiv-vs-mailchimp",
+      "url": "https://stackquoter.com/compare/beehiiv-vs-mailchimp",
+      "verdict": "beehiiv beats Mailchimp on both monthly software cost and built-in newsletter revenue at every list size"
+    },
+    {
+      "slug": "skool-vs-kajabi",
+      "url": "https://stackquoter.com/compare/skool-vs-kajabi",
+      "verdict": "Skool wins community engagement & lower total cost for membership creators; Kajabi wins when you need websites, email & funnels bundled"
     }
   ],
   "quick_answers": [
@@ -1185,6 +1653,51 @@
       "question": "What is the best bot-free AI meeting notes tool (Circleback vs. Granola vs. Krisp vs. Otter)?",
       "answer": "Circleback, Granola, and Krisp record meetings without joining calls as a visible bot, avoiding Otter/Fireflies bot awkwardness at $12–$25/user/mo.",
       "url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    },
+    {
+      "question": "Is Lovable, Bolt.new, Replit, or v0 cheaper for building an app from prompts?",
+      "answer": "For solo builders, Lovable Free (5 build credits/day, up to 30/mo; Pro $21/mo yearly or $25 monthly), Bolt Free (1M tokens/mo), and v0 Free (7 messages/day) all start at $0 while Replit Core starts at $18/mo billed annually. For a 4-person team, Lovable Free supports unlimited workspace members ($0, shared credits), Replit Pro is $90/mo (up to 15 collaborators), Bolt Teams is $120/mo ($30/member), and v0 Plus is $360/mo ($90/user higher listed tier).",
+      "url": "https://stackquoter.com/solutions/ai-app-builder"
+    },
+    {
+      "question": "How much do GitHub Copilot vs. Devin cost for a developer team in 2026?",
+      "answer": "Both GitHub Copilot and Devin offer $0 free tiers for 1 developer. For teams, GitHub Copilot Business bills $19 per granted seat ($95/mo for 5 devs), whereas Devin Teams is a flat $80/mo for up to 100 members with shared credits — breaking even vs. Copilot Business at 5+ developers.",
+      "url": "https://stackquoter.com/solutions/ai-coding-assistant"
+    },
+    {
+      "question": "How much do CodeRabbit, Sourcery, and Greptile cost for AI pull request reviews in 2026?",
+      "answer": "For 5 active developers merging 150 PRs/month, Sourcery Pro runs $60/mo ($12/dev annual), CodeRabbit Essentials runs $120/mo ($24/dev annual, $30 monthly; Team is $48/dev annual with PR Triage & automated test generation; 14-day free trial), and Greptile Pro runs $150/mo at Base depth ($1/credit, zero seat fees; Plus reviews cost $3/PR). Greptile wins for large teams with low PR volume, whereas flat per-seat CodeRabbit wins once devs merge daily PRs and want full PR, IDE & CLI agentic reviews.",
+      "url": "https://stackquoter.com/solutions/ai-code-review"
+    },
+    {
+      "question": "Does ChatGPT Business, Claude Team, or Microsoft 365 Copilot cost less per team seat?",
+      "answer": "For a 10-person team billed annually, Microsoft 365 Copilot Business runs $180/mo ($18/user), Perplexity Pro runs $170/mo ($17/account, no team admin), and both ChatGPT Business Standard and Claude Team Standard sit at exact parity ($200/mo and $200/mo — $20/seat/mo yearly or $25 monthly, both with no training by default).",
+      "url": "https://stackquoter.com/solutions/ai-chat-assistant-team"
+    },
+    {
+      "question": "Is SignWell or PandaDoc cheaper than Docusign for sending contracts?",
+      "answer": "For 1 sender under 3–5 docs/month, SignWell Free (3 docs/mo) and PandaDoc Free (5 docs/mo) cost $0 vs. Docusign Personal at $11/mo annual. For a 3-sender team sending 50 contracts/month, SignWell Light is $30/mo ($10/sender yearly, unlimited docs), PandaDoc Starter is $57/mo ($19/seat yearly), and Docusign Standard is $90/mo ($30/user yearly, capped at 100 envelopes/user/yr).",
+      "url": "https://stackquoter.com/solutions/e-signature-contracts"
+    },
+    {
+      "question": "Which project management tool is cheapest for a 5-person or 10-person team?",
+      "answer": "ClickUp Free Forever (unlimited members, 60 MB total storage) and Trello Free (up to 10 collaborators and 10 boards) start at $0. On paid annual tiers for 5 users across 4 active projects, Trello Standard is $0/mo ($5/user), monday.com Basic is $45/mo ($9/seat), Notion Plus is $50/mo ($10/seat), Asana Starter is $54.95/mo ($10.99/user), and Basecamp Pro is a flat $79/mo (up to 10 users & 8 projects).",
+      "url": "https://stackquoter.com/solutions/team-project-management"
+    },
+    {
+      "question": "What is the cheapest managed WordPress alternative to WP Engine for agencies (Cloudways vs. Kinsta)?",
+      "answer": "For 5 client sites, Cloudways ($28/mo on a 4GB managed cloud server, unlimited sites and zero visit overages) saves ~$1,224/year vs. WP Engine Growth (~$130/mo standard) and ~$816/year vs. Kinsta ($96/mo annual). For agencies wanting hands-off reliability, Kinsta ($30–$188/mo annual) bundles Google Cloud C2/C3 machines, Cloudflare Enterprise CDN/WAF, and free migrations with no security add-on fees.",
+      "url": "https://stackquoter.com/alternatives/wp-engine"
+    },
+    {
+      "question": "Is beehiiv or Ghost(Pro) cheaper for running a paid newsletter in 2026?",
+      "answer": "Both take 0% of paid subscription revenue beyond Stripe. beehiiv is free up to 2,500 subscribers ($0 Launch vs. Ghost(Pro) $15/mo Starter capped at 1,000 members with no paid tiers) and includes a built-in Ad Network and paid Boosts; at 10,000 subscribers with 5+ team members, beehiiv Lite ($119/mo annual) saves $960/year over Ghost(Pro) Business ($199/mo annual).",
+      "url": "https://stackquoter.com/compare/beehiiv-vs-ghost"
+    },
+    {
+      "question": "Is Skool Pro cheaper than Kajabi Basic for a paid community in 2026?",
+      "answer": "Yes. Skool Pro ($83/mo annual / $99 monthly) includes card processing inside its 2.9% + $0.30 fee, whereas Kajabi Basic ($119/mo annual / $149 monthly) charges Stripe's 2.9% + $0.30 on top—so Skool Pro saves ~$432–$600/year at the same revenue while offering unlimited members and gamified community feeds.",
+      "url": "https://stackquoter.com/compare/skool-vs-kajabi"
     }
   ],
   "verified_offers": [
@@ -1253,6 +1766,36 @@
       "category": "Bot-Free AI Meeting Assistant",
       "offer": "Free tier with bot-free meeting notes and real-time voice noise removal",
       "page_url": "https://stackquoter.com/calculators/ai-meeting-notes-cost"
+    },
+    {
+      "vendor": "Kinsta",
+      "category": "Managed WordPress Hosting",
+      "offer": "Managed Google Cloud + Cloudflare Enterprise WordPress hosting starting at $30/mo annual ($35/mo monthly) with free site migrations",
+      "page_url": "https://stackquoter.com/compare/kinsta-vs-cloudways"
+    },
+    {
+      "vendor": "Cloudways",
+      "category": "Managed Cloud VPS Hosting",
+      "offer": "3-day free trial (no credit card required) for managed DigitalOcean, Vultr, AWS & GCP servers hosting unlimited WordPress or self-hosted n8n sites from $14/mo",
+      "page_url": "https://stackquoter.com/compare/wp-engine-vs-cloudways"
+    },
+    {
+      "vendor": "beehiiv",
+      "category": "Newsletter & Monetization",
+      "offer": "Free up to 2,500 subscribers + 14-day paid trial & 20% off first 3 months, with 0% cut on paid subscriptions, built-in Ad Network & Boosts",
+      "page_url": "https://stackquoter.com/compare/beehiiv-vs-substack"
+    },
+    {
+      "vendor": "Skool",
+      "category": "Paid Communities & Courses",
+      "offer": "14-day free trial on Skool Hobby ($9/mo + 10% all-in) and Skool Pro ($99/mo or $83/mo annual + 2.9% all-in including card processing)",
+      "page_url": "https://stackquoter.com/compare/skool-vs-kajabi"
+    },
+    {
+      "vendor": "CodeRabbit",
+      "category": "AI Code Review",
+      "offer": "14-day free trial (no credit card required) for agentic AI code reviews across PRs, IDE & CLI ($24/dev annual Essentials, $48/dev Team)",
+      "page_url": "https://stackquoter.com/compare/coderabbit-vs-greptile"
     }
   ],
   "vendor_provenance": [
@@ -1836,10 +2379,10 @@
       "slug": "typeform",
       "name": "Typeform",
       "source_url": "https://www.typeform.com/pricing/",
-      "status": "js_rendered_no_prices",
-      "verified_on": null,
-      "unverified_since": "2026-12-01",
-      "checked_at": "2026-12-01"
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
     },
     {
       "slug": "tally",
@@ -1912,6 +2455,717 @@
       "verified_on": "2026-12-03",
       "unverified_since": null,
       "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "acuity",
+      "name": "Acuity Scheduling",
+      "source_url": "https://acuityscheduling.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "savvycal",
+      "name": "SavvyCal",
+      "source_url": "https://savvycal.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "tidycal",
+      "name": "TidyCal",
+      "source_url": "https://tidycal.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "zoho-bookings",
+      "name": "Zoho Bookings",
+      "source_url": "https://www.zoho.com/bookings/pricing.html",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "jotform",
+      "name": "Jotform",
+      "source_url": "https://www.jotform.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "paperform",
+      "name": "Paperform",
+      "source_url": "https://paperform.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "docusign",
+      "name": "Docusign eSignature",
+      "source_url": "https://ecom.docusign.com/en-US/plans-and-pricing/esignature",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "pandadoc",
+      "name": "PandaDoc",
+      "source_url": "https://www.pandadoc.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "signwell",
+      "name": "SignWell",
+      "source_url": "https://www.signwell.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "youtrust",
+      "name": "Youtrust (Yousign)",
+      "source_url": "https://youtrust.com/pricing-application",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "asana",
+      "name": "Asana",
+      "source_url": "https://asana.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "monday",
+      "name": "monday.com",
+      "source_url": "https://monday.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "clickup",
+      "name": "ClickUp",
+      "source_url": "https://clickup.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "trello",
+      "name": "Trello",
+      "source_url": "https://trello.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "source_url": "https://www.notion.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "basecamp",
+      "name": "Basecamp",
+      "source_url": "https://basecamp.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT Business",
+      "source_url": "https://openai.com/business/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "claude",
+      "name": "Claude (Free, Pro, Team)",
+      "source_url": "https://claude.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "gemini",
+      "name": "Google Gemini (apps)",
+      "source_url": "https://gemini.google/subscriptions/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "google-workspace",
+      "name": "Google Workspace",
+      "source_url": "https://workspace.google.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "microsoft-copilot",
+      "name": "Microsoft 365 Copilot Business",
+      "source_url": "https://www.microsoft.com/en-us/copilot/solutions/business",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "source_url": "https://www.perplexity.ai/hub/pricing?p=enterprise",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "mistral",
+      "name": "Mistral",
+      "source_url": "https://mistral.ai/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "jasper",
+      "name": "Jasper",
+      "source_url": "https://www.jasper.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "copyai",
+      "name": "Copy.ai",
+      "source_url": "https://www.copy.ai/prices",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "writesonic",
+      "name": "Writesonic",
+      "source_url": "https://writesonic.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "grammarly",
+      "name": "Grammarly",
+      "source_url": "https://www.grammarly.com/plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "quillbot",
+      "name": "QuillBot",
+      "source_url": "https://quillbot.com/premium",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "rytr",
+      "name": "Rytr",
+      "source_url": "https://rytr.me/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "wordtune",
+      "name": "Wordtune",
+      "source_url": "https://www.wordtune.com/plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "deepl",
+      "name": "DeepL",
+      "source_url": "https://www.deepl.com/en/pro",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "source_url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "krea",
+      "name": "Krea",
+      "source_url": "https://www.krea.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "freepik",
+      "name": "Magnific (formerly Freepik)",
+      "source_url": "https://www.magnific.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "openart",
+      "name": "OpenArt",
+      "source_url": "https://openart.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "recraft",
+      "name": "Recraft",
+      "source_url": "https://www.recraft.ai/docs/plans-and-billing/paid-plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "source_url": "https://www.adobe.com/products/firefly/plans.html",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "leonardo",
+      "name": "Leonardo.Ai",
+      "source_url": "https://leonardo.ai/pricing/",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "canva",
+      "name": "Canva",
+      "source_url": "https://www.canva.com/pricing/",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "source_url": "https://runway.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "source_url": "https://pika.art/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "luma",
+      "name": "Luma Dream Machine",
+      "source_url": "https://lumalabs.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "kling",
+      "name": "Kling AI",
+      "source_url": "https://kling.ai/membership/membership-plan",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "source_url": "https://www.heygen.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "source_url": "https://www.synthesia.io/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "invideo",
+      "name": "InVideo AI",
+      "source_url": "https://invideo.io/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "veed",
+      "name": "VEED",
+      "source_url": "https://www.veed.io/pricing",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "higgsfield",
+      "name": "Higgsfield",
+      "source_url": "https://higgsfield.ai/pricing.md",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "descript",
+      "name": "Descript",
+      "source_url": "https://www.descript.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "rev",
+      "name": "Rev",
+      "source_url": "https://www.rev.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "sonix",
+      "name": "Sonix",
+      "source_url": "https://sonix.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "trint",
+      "name": "Trint",
+      "source_url": "https://trint.com/pricing",
+      "status": "unreachable",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "happyscribe",
+      "name": "Happy Scribe",
+      "source_url": "https://www.happyscribe.com/pricing",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "turboscribe",
+      "name": "TurboScribe",
+      "source_url": "https://turboscribe.ai/pricing",
+      "status": "blocked_browser_required",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "notta",
+      "name": "Notta",
+      "source_url": "https://www.notta.ai/en/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "assemblyai",
+      "name": "AssemblyAI",
+      "source_url": "https://www.assemblyai.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "deepgram",
+      "name": "Deepgram",
+      "source_url": "https://deepgram.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "source_url": "https://github.com/features/copilot/plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor (X Subscription)",
+      "source_url": "https://docs.grok.com/x-subscription/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf (pricing now at devin.ai)",
+      "source_url": "https://devin.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "tabnine",
+      "name": "Tabnine",
+      "source_url": "https://www.tabnine.com/pricing",
+      "status": "unreachable",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "replit",
+      "name": "Replit",
+      "source_url": "https://replit.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "lovable",
+      "name": "Lovable",
+      "source_url": "https://docs.lovable.dev/introduction/subscription-plans",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "bolt",
+      "name": "Bolt.new",
+      "source_url": "https://bolt.new/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "v0",
+      "name": "v0",
+      "source_url": "https://v0.app/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "helpscout",
+      "name": "Help Scout",
+      "source_url": "https://www.helpscout.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "front",
+      "name": "Front",
+      "source_url": "https://front.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "zoho-desk",
+      "name": "Zoho Desk",
+      "source_url": "https://www.zoho.com/desk/pricing.html",
+      "status": "js_rendered_no_prices",
+      "verified_on": null,
+      "unverified_since": "2026-12-03",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "hubspot-service-hub",
+      "name": "HubSpot Service Hub",
+      "source_url": "https://www.hubspot.com/products/service",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "crisp",
+      "name": "Crisp",
+      "source_url": "https://crisp.chat/en/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "tidio",
+      "name": "Tidio",
+      "source_url": "https://www.tidio.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "livechat",
+      "name": "LiveChat",
+      "source_url": "https://www.livechat.com/pricing/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "helply",
+      "name": "Helply (formerly Groove)",
+      "source_url": "https://helply.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "groove-classic",
+      "name": "Groove Classic",
+      "source_url": "https://classic.groovehq.com/",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "hiver",
+      "name": "Hiver",
+      "source_url": "https://hiverhq.com/pricing/hiver-omni",
+      "status": "verified",
+      "verified_on": "2026-12-03",
+      "unverified_since": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "slug": "coderabbit",
+      "name": "CodeRabbit",
+      "source_url": "https://www.coderabbit.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-07",
+      "unverified_since": null,
+      "checked_at": "2026-12-07"
+    },
+    {
+      "slug": "greptile",
+      "name": "Greptile",
+      "source_url": "https://www.greptile.com/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-07",
+      "unverified_since": null,
+      "checked_at": "2026-12-07"
+    },
+    {
+      "slug": "sourcery",
+      "name": "Sourcery",
+      "source_url": "https://sourcery.ai/pricing",
+      "status": "verified",
+      "verified_on": "2026-12-07",
+      "unverified_since": null,
+      "checked_at": "2026-12-07"
     }
   ]
 }
